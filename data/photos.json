@@ -9018,5 +9018,19 @@
     "emotion": "Sadness",
     "valence": "-0.32",
     "arousal": "-0.38"
+  },
+  {
+    "id": "20261209-183354-f6f4",
+    "date": "2026-12-09",
+    "time": "18:33:54",
+    "thumb": "images/thumbs/2026-12-09/20261209-183354-f6f4.jpg",
+    "image": "images/2026-12-09/20261209-183354-f6f4.jpg",
+    "large": "images/large/2026-12-09/20261209-183354-f6f4.jpg",
+    "doing": "researching",
+    "category": "work",
+    "description": "This is a girl standing against a wall, looking directly at the camera with a slight pout. She is wearing earrings and a necklace, and her hair is down around her face.",
+    "emotion": "Anger",
+    "valence": "-0.31",
+    "arousal": "0.01"
   }
 ]
