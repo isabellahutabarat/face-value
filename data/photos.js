@@ -8879,5 +8879,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.28",
     "arousal": "-0.24"
+  },
+  {
+    "id": "20261209-155220-3508",
+    "date": "2026-12-09",
+    "time": "15:52:20",
+    "thumb": "images/thumbs/2026-12-09/20261209-155220-3508.jpg",
+    "image": "images/2026-12-09/20261209-155220-3508.jpg",
+    "large": "images/large/2026-12-09/20261209-155220-3508.jpg",
+    "doing": "watching new girl",
+    "category": "shows",
+    "description": "This is a girl sitting in a corner, with her hand resting on her head.",
+    "emotion": "Sadness",
+    "valence": "-0.38",
+    "arousal": "-0.27"
   }
 ];
