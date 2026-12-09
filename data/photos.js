@@ -8672,5 +8672,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.12",
     "arousal": "-0.11"
+  },
+  {
+    "id": "20261209-115521-4a25",
+    "date": "2026-12-09",
+    "time": "11:55:21",
+    "thumb": "images/thumbs/2026-12-09/20261209-115521-4a25.jpg",
+    "image": "images/2026-12-09/20261209-115521-4a25.jpg",
+    "large": "images/large/2026-12-09/20261209-115521-4a25.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl looking at the camera in a dark room. She is wearing large earrings and a shirt with a hoodie.",
+    "emotion": "Neutral",
+    "valence": "-0.02",
+    "arousal": "-0.22"
   }
 ];
