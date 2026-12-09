@@ -8714,5 +8714,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.33",
     "arousal": "-0.21"
+  },
+  {
+    "id": "20261209-124933-5fa4",
+    "date": "2026-12-09",
+    "time": "12:49:33",
+    "thumb": "images/thumbs/2026-12-09/20261209-124933-5fa4.jpg",
+    "image": "images/2026-12-09/20261209-124933-5fa4.jpg",
+    "large": "images/large/2026-12-09/20261209-124933-5fa4.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl leaning her head on her hand against a wall. She has her eyes closed.",
+    "emotion": "Sadness",
+    "valence": "-0.36",
+    "arousal": "-0.29"
   }
 ];
