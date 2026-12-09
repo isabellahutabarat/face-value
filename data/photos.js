@@ -8991,5 +8991,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.42",
     "arousal": "-0.24"
+  },
+  {
+    "id": "20261209-180202-c6d0",
+    "date": "2026-12-09",
+    "time": "18:02:02",
+    "thumb": "images/thumbs/2026-12-09/20261209-180202-c6d0.jpg",
+    "image": "images/2026-12-09/20261209-180202-c6d0.jpg",
+    "large": "images/large/2026-12-09/20261209-180202-c6d0.jpg",
+    "doing": "reading an article",
+    "category": null,
+    "description": "This is a girl holding her hand up to her face in a store. She is looking at the camera with a slight frown.",
+    "emotion": "Neutral",
+    "valence": "-0.27",
+    "arousal": "-0.25"
   }
 ];
