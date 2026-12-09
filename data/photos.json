@@ -8794,5 +8794,19 @@
     "emotion": "Sadness",
     "valence": "-0.40",
     "arousal": "-0.13"
+  },
+  {
+    "id": "20261209-141122-a372",
+    "date": "2026-12-09",
+    "time": "14:11:22",
+    "thumb": "images/thumbs/2026-12-09/20261209-141122-a372.jpg",
+    "image": "images/2026-12-09/20261209-141122-a372.jpg",
+    "large": "images/large/2026-12-09/20261209-141122-a372.jpg",
+    "doing": "writing essay",
+    "category": null,
+    "description": "This is a girl standing against a wall, wearing headphones. She is looking straight ahead with a neutral expression.",
+    "emotion": "Anger",
+    "valence": "-0.38",
+    "arousal": "-0.02"
   }
 ]
