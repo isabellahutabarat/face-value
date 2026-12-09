@@ -8766,5 +8766,19 @@
     "emotion": "Sadness",
     "valence": "-0.45",
     "arousal": "-0.24"
+  },
+  {
+    "id": "20261209-134059-1ac4",
+    "date": "2026-12-09",
+    "time": "13:40:59",
+    "thumb": "images/thumbs/2026-12-09/20261209-134059-1ac4.jpg",
+    "image": "images/2026-12-09/20261209-134059-1ac4.jpg",
+    "large": "images/large/2026-12-09/20261209-134059-1ac4.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl wearing headphones and looking straight ahead against a textured wall. She is standing in a space with a dark background.",
+    "emotion": "Sadness",
+    "valence": "-0.39",
+    "arousal": "-0.17"
   }
 ]
