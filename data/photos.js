@@ -8742,5 +8742,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.28",
     "arousal": "-0.14"
+  },
+  {
+    "id": "20261209-131753-d0e6",
+    "date": "2026-12-09",
+    "time": "13:17:53",
+    "thumb": "images/thumbs/2026-12-09/20261209-131753-d0e6.jpg",
+    "image": "images/2026-12-09/20261209-131753-d0e6.jpg",
+    "large": "images/large/2026-12-09/20261209-131753-d0e6.jpg",
+    "doing": "writing essay",
+    "category": null,
+    "description": "This is a person sitting in a dark space, with their hands touching their face. They are holding their hands up to their cheeks."
   }
 ];
