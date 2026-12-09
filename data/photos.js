@@ -8935,5 +8935,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.37",
     "arousal": "-0.19"
+  },
+  {
+    "id": "20261209-165258-e9b8",
+    "date": "2026-12-09",
+    "time": "16:52:58",
+    "thumb": "images/thumbs/2026-12-09/20261209-165258-e9b8.jpg",
+    "image": "images/2026-12-09/20261209-165258-e9b8.jpg",
+    "large": "images/large/2026-12-09/20261209-165258-e9b8.jpg",
+    "doing": "looking at design work",
+    "category": null,
+    "description": "This is a girl sitting in a chair in a room, holding a hand up to her face. She is wearing headphones and appears to be looking at the camera.",
+    "emotion": "Sadness",
+    "valence": "-0.46",
+    "arousal": "-0.06"
   }
 ];
