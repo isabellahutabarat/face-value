@@ -8906,5 +8906,19 @@
     "emotion": "Anger",
     "valence": "-0.42",
     "arousal": "-0.06"
+  },
+  {
+    "id": "20261209-163110-867e",
+    "date": "2026-12-09",
+    "time": "16:31:10",
+    "thumb": "images/thumbs/2026-12-09/20261209-163110-867e.jpg",
+    "image": "images/2026-12-09/20261209-163110-867e.jpg",
+    "large": "images/large/2026-12-09/20261209-163110-867e.jpg",
+    "doing": "submitting work",
+    "category": null,
+    "description": "This is a girl wearing headphones and holding her hand to her face in a room. She is standing against a wall with an object attached to it.",
+    "emotion": "Sadness",
+    "valence": "-0.45",
+    "arousal": "-0.13"
   }
 ]
