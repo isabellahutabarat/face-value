@@ -9005,5 +9005,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.27",
     "arousal": "-0.25"
+  },
+  {
+    "id": "20261209-181641-2568",
+    "date": "2026-12-09",
+    "time": "18:16:41",
+    "thumb": "images/thumbs/2026-12-09/20261209-181641-2568.jpg",
+    "image": "images/2026-12-09/20261209-181641-2568.jpg",
+    "large": "images/large/2026-12-09/20261209-181641-2568.jpg",
+    "doing": "on the phone",
+    "category": null,
+    "description": "This is a girl standing in a room with a textured wall behind her. She is looking downwards with her mouth slightly open.",
+    "emotion": "Sadness",
+    "valence": "-0.32",
+    "arousal": "-0.38"
   }
 ];
