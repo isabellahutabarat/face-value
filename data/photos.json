@@ -8727,5 +8727,19 @@
     "emotion": "Sadness",
     "valence": "-0.36",
     "arousal": "-0.29"
+  },
+  {
+    "id": "20261209-130734-0a57",
+    "date": "2026-12-09",
+    "time": "13:07:34",
+    "thumb": "images/thumbs/2026-12-09/20261209-130734-0a57.jpg",
+    "image": "images/2026-12-09/20261209-130734-0a57.jpg",
+    "large": "images/large/2026-12-09/20261209-130734-0a57.jpg",
+    "doing": "writing essay",
+    "category": null,
+    "description": "This is a girl standing in a room with a textured wall behind her, looking directly at the camera. She is wearing a hoodie and has her mouth slightly open.",
+    "emotion": "Neutral",
+    "valence": "-0.28",
+    "arousal": "-0.14"
   }
 ]
