@@ -8699,5 +8699,19 @@
     "emotion": "Neutral",
     "valence": "-0.03",
     "arousal": "-0.25"
+  },
+  {
+    "id": "20261209-123152-4637",
+    "date": "2026-12-09",
+    "time": "12:31:52",
+    "thumb": "images/thumbs/2026-12-09/20261209-123152-4637.jpg",
+    "image": "images/2026-12-09/20261209-123152-4637.jpg",
+    "large": "images/large/2026-12-09/20261209-123152-4637.jpg",
+    "doing": "writing essay",
+    "category": null,
+    "description": "This is a girl sitting in a room with a wall behind her. She is looking down with her eyes closed.",
+    "emotion": "Sadness",
+    "valence": "-0.33",
+    "arousal": "-0.21"
   }
 ]
