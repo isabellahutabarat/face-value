@@ -8780,5 +8780,19 @@
     "emotion": "Sadness",
     "valence": "-0.39",
     "arousal": "-0.17"
+  },
+  {
+    "id": "20261209-135753-6621",
+    "date": "2026-12-09",
+    "time": "13:57:53",
+    "thumb": "images/thumbs/2026-12-09/20261209-135753-6621.jpg",
+    "image": "images/2026-12-09/20261209-135753-6621.jpg",
+    "large": "images/large/2026-12-09/20261209-135753-6621.jpg",
+    "doing": "writing essay",
+    "category": null,
+    "description": "This is a person standing against a textured wall, looking directly at the camera with a neutral expression. They are wearing headphones and a hoodie.",
+    "emotion": "Sadness",
+    "valence": "-0.40",
+    "arousal": "-0.13"
   }
 ]
