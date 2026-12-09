@@ -8920,5 +8920,19 @@
     "emotion": "Sadness",
     "valence": "-0.45",
     "arousal": "-0.13"
+  },
+  {
+    "id": "20261209-164228-8cb6",
+    "date": "2026-12-09",
+    "time": "16:42:28",
+    "thumb": "images/thumbs/2026-12-09/20261209-164228-8cb6.jpg",
+    "image": "images/2026-12-09/20261209-164228-8cb6.jpg",
+    "large": "images/large/2026-12-09/20261209-164228-8cb6.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person standing in a booth, looking at the camera with their hand resting on the edge of something. They are wearing earbuds and appear to be holding a garment.",
+    "emotion": "Neutral",
+    "valence": "-0.37",
+    "arousal": "-0.19"
   }
 ]
