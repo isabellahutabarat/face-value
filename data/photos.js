@@ -8893,5 +8893,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.38",
     "arousal": "-0.27"
+  },
+  {
+    "id": "20261209-161101-88d7",
+    "date": "2026-12-09",
+    "time": "16:11:01",
+    "thumb": "images/thumbs/2026-12-09/20261209-161101-88d7.jpg",
+    "image": "images/2026-12-09/20261209-161101-88d7.jpg",
+    "large": "images/large/2026-12-09/20261209-161101-88d7.jpg",
+    "doing": "writing essay",
+    "category": null,
+    "description": "This is a girl wearing headphones and looking straight ahead against a wall.",
+    "emotion": "Anger",
+    "valence": "-0.42",
+    "arousal": "-0.06"
   }
 ];
