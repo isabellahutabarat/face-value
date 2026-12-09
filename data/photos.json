@@ -8822,5 +8822,19 @@
     "emotion": "Sadness",
     "valence": "-0.33",
     "arousal": "-0.16"
+  },
+  {
+    "id": "20261209-144555-0d59",
+    "date": "2026-12-09",
+    "time": "14:45:55",
+    "thumb": "images/thumbs/2026-12-09/20261209-144555-0d59.jpg",
+    "image": "images/2026-12-09/20261209-144555-0d59.jpg",
+    "large": "images/large/2026-12-09/20261209-144555-0d59.jpg",
+    "doing": "writing my essay",
+    "category": null,
+    "description": "This is a person looking at the camera while wearing headphones. They are standing against a textured wall.",
+    "emotion": "Sadness",
+    "valence": "-0.36",
+    "arousal": "-0.19"
   }
 ]
