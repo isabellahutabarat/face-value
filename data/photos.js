@@ -8753,5 +8753,19 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "writing essay",
     "category": null,
     "description": "This is a person sitting in a dark space, with their hands touching their face. They are holding their hands up to their cheeks."
+  },
+  {
+    "id": "20261209-132949-7343",
+    "date": "2026-12-09",
+    "time": "13:29:49",
+    "thumb": "images/thumbs/2026-12-09/20261209-132949-7343.jpg",
+    "image": "images/2026-12-09/20261209-132949-7343.jpg",
+    "large": "images/large/2026-12-09/20261209-132949-7343.jpg",
+    "doing": "writing my essay",
+    "category": null,
+    "description": "This is a person standing in a room with a wall behind them, wearing headphones and looking directly at the camera.",
+    "emotion": "Sadness",
+    "valence": "-0.45",
+    "arousal": "-0.24"
   }
 ];
