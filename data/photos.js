@@ -8963,5 +8963,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.32",
     "arousal": "-0.23"
+  },
+  {
+    "id": "20261209-172630-1c57",
+    "date": "2026-12-09",
+    "time": "17:26:30",
+    "thumb": "images/thumbs/2026-12-09/20261209-172630-1c57.jpg",
+    "image": "images/2026-12-09/20261209-172630-1c57.jpg",
+    "large": "images/large/2026-12-09/20261209-172630-1c57.jpg",
+    "doing": "researching",
+    "category": "work",
+    "description": "This is a person standing in a room, looking at the camera with a slight expression. They are wearing headphones and a decorative hanging object is visible behind them.",
+    "emotion": "Anger",
+    "valence": "-0.34",
+    "arousal": "0.14"
   }
 ];
