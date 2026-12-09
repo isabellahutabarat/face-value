@@ -8808,5 +8808,19 @@
     "emotion": "Anger",
     "valence": "-0.38",
     "arousal": "-0.02"
+  },
+  {
+    "id": "20261209-142929-52b8",
+    "date": "2026-12-09",
+    "time": "14:29:29",
+    "thumb": "images/thumbs/2026-12-09/20261209-142929-52b8.jpg",
+    "image": "images/2026-12-09/20261209-142929-52b8.jpg",
+    "large": "images/large/2026-12-09/20261209-142929-52b8.jpg",
+    "doing": "writing essay",
+    "category": null,
+    "description": "This is a girl with her arm raised, holding her hand up, sitting on a surface with a dark background behind her. She is wearing headphones and looking downwards.",
+    "emotion": "Sadness",
+    "valence": "-0.33",
+    "arousal": "-0.16"
   }
 ]
