@@ -8644,5 +8644,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.31",
     "arousal": "-0.02"
+  },
+  {
+    "id": "20261209-111719-f785",
+    "date": "2026-12-09",
+    "time": "11:17:19",
+    "thumb": "images/thumbs/2026-12-09/20261209-111719-f785.jpg",
+    "image": "images/2026-12-09/20261209-111719-f785.jpg",
+    "large": "images/large/2026-12-09/20261209-111719-f785.jpg",
+    "doing": "editing website",
+    "category": null,
+    "description": "This is a person standing against a textured wall, looking downwards. They are wearing a jacket and have large earrings.",
+    "emotion": "Sadness",
+    "valence": "-0.38",
+    "arousal": "-0.12"
   }
 ];
