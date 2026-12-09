@@ -8865,5 +8865,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.32",
     "arousal": "-0.30"
+  },
+  {
+    "id": "20261209-153533-7de0",
+    "date": "2026-12-09",
+    "time": "15:35:33",
+    "thumb": "images/thumbs/2026-12-09/20261209-153533-7de0.jpg",
+    "image": "images/2026-12-09/20261209-153533-7de0.jpg",
+    "large": "images/large/2026-12-09/20261209-153533-7de0.jpg",
+    "doing": "eating lunch",
+    "category": "eating",
+    "description": "This is a girl sitting against a wall, wearing headphones and looking downwards. She is holding a necklace and a hooded sweatshirt.",
+    "emotion": "Neutral",
+    "valence": "-0.28",
+    "arousal": "-0.24"
   }
 ];
