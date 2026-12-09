@@ -8686,5 +8686,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.02",
     "arousal": "-0.22"
+  },
+  {
+    "id": "20261209-120927-22f6",
+    "date": "2026-12-09",
+    "time": "12:09:27",
+    "thumb": "images/thumbs/2026-12-09/20261209-120927-22f6.jpg",
+    "image": "images/2026-12-09/20261209-120927-22f6.jpg",
+    "large": "images/large/2026-12-09/20261209-120927-22f6.jpg",
+    "doing": "on a call",
+    "category": null,
+    "description": "This is a girl looking at the camera in a room. She is wearing a shirt and hoop earrings, and her hair is pulled back.",
+    "emotion": "Neutral",
+    "valence": "-0.03",
+    "arousal": "-0.25"
   }
 ];
