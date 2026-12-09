@@ -8977,5 +8977,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Anger",
     "valence": "-0.34",
     "arousal": "0.14"
+  },
+  {
+    "id": "20261209-174342-0fbc",
+    "date": "2026-12-09",
+    "time": "17:43:42",
+    "thumb": "images/thumbs/2026-12-09/20261209-174342-0fbc.jpg",
+    "image": "images/2026-12-09/20261209-174342-0fbc.jpg",
+    "large": "images/large/2026-12-09/20261209-174342-0fbc.jpg",
+    "doing": "researching",
+    "category": "work",
+    "description": "This is a girl sitting in a chair at a table, wearing headphones and looking at the camera. She is sitting in a bench with a jacket over her shoulders.",
+    "emotion": "Sadness",
+    "valence": "-0.42",
+    "arousal": "-0.24"
   }
 ];
