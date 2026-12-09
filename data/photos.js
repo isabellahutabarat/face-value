@@ -8837,5 +8837,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.36",
     "arousal": "-0.19"
+  },
+  {
+    "id": "20261209-150707-f02e",
+    "date": "2026-12-09",
+    "time": "15:07:07",
+    "thumb": "images/thumbs/2026-12-09/20261209-150707-f02e.jpg",
+    "image": "images/2026-12-09/20261209-150707-f02e.jpg",
+    "large": "images/large/2026-12-09/20261209-150707-f02e.jpg",
+    "doing": "eating lunch",
+    "category": "eating",
+    "description": "This is a person leaning against a wall with their forearms resting on it. They have their hands behind their head and are wearing headphones.",
+    "emotion": "Sadness",
+    "valence": "-0.45",
+    "arousal": "-0.01"
   }
 ];
