@@ -8657,5 +8657,19 @@
     "emotion": "Sadness",
     "valence": "-0.38",
     "arousal": "-0.12"
+  },
+  {
+    "id": "20261209-113435-f810",
+    "date": "2026-12-09",
+    "time": "11:34:35",
+    "thumb": "images/thumbs/2026-12-09/20261209-113435-f810.jpg",
+    "image": "images/2026-12-09/20261209-113435-f810.jpg",
+    "large": "images/large/2026-12-09/20261209-113435-f810.jpg",
+    "doing": null,
+    "category": "unlabeled",
+    "description": "This is a girl standing against a wall, looking directly at the camera. She is wearing a necklace and large hoop earrings.",
+    "emotion": "Neutral",
+    "valence": "-0.12",
+    "arousal": "-0.11"
   }
 ]
