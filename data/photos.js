@@ -8851,5 +8851,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.45",
     "arousal": "-0.01"
+  },
+  {
+    "id": "20261209-152029-8dc2",
+    "date": "2026-12-09",
+    "time": "15:20:29",
+    "thumb": "images/thumbs/2026-12-09/20261209-152029-8dc2.jpg",
+    "image": "images/2026-12-09/20261209-152029-8dc2.jpg",
+    "large": "images/large/2026-12-09/20261209-152029-8dc2.jpg",
+    "doing": "eating lunch",
+    "category": "eating",
+    "description": "This is a girl listening to music with earbuds while standing against a wall. She has her eyes closed and is wearing headphones and jewelry.",
+    "emotion": "Sadness",
+    "valence": "-0.32",
+    "arousal": "-0.30"
   }
 ];
