@@ -8949,5 +8949,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.46",
     "arousal": "-0.06"
+  },
+  {
+    "id": "20261209-171006-0eef",
+    "date": "2026-12-09",
+    "time": "17:10:06",
+    "thumb": "images/thumbs/2026-12-09/20261209-171006-0eef.jpg",
+    "image": "images/2026-12-09/20261209-171006-0eef.jpg",
+    "large": "images/large/2026-12-09/20261209-171006-0eef.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl holding her hand up to her face in a room with a ceiling grid. She is looking towards the camera with a neutral expression.",
+    "emotion": "Neutral",
+    "valence": "-0.32",
+    "arousal": "-0.23"
   }
 ];
