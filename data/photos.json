@@ -9200,5 +9200,19 @@
     "emotion": "Surprise",
     "valence": "-0.14",
     "arousal": "0.23"
+  },
+  {
+    "id": "20261210-135539-1f8d",
+    "date": "2026-12-10",
+    "time": "13:55:39",
+    "thumb": "images/thumbs/2026-12-10/20261210-135539-1f8d.jpg",
+    "image": "images/2026-12-10/20261210-135539-1f8d.jpg",
+    "large": "images/large/2026-12-10/20261210-135539-1f8d.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl looking at the camera in a room. She is wearing glasses and has her mouth slightly open.",
+    "emotion": "Neutral",
+    "valence": "-0.36",
+    "arousal": "-0.15"
   }
 ]
