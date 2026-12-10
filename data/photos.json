@@ -9228,5 +9228,19 @@
     "emotion": "Neutral",
     "valence": "-0.32",
     "arousal": "0.07"
+  },
+  {
+    "id": "20261210-142024-206f",
+    "date": "2026-12-10",
+    "time": "14:20:24",
+    "thumb": "images/thumbs/2026-12-10/20261210-142024-206f.jpg",
+    "image": "images/2026-12-10/20261210-142024-206f.jpg",
+    "large": "images/large/2026-12-10/20261210-142024-206f.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying in bed with their head resting on a pillow. They are looking towards the camera with their eyes closed.",
+    "emotion": "Neutral",
+    "valence": "-0.22",
+    "arousal": "-0.05"
   }
 ]
