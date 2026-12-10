@@ -9298,5 +9298,19 @@
     "emotion": "Surprise",
     "valence": "-0.20",
     "arousal": "0.10"
+  },
+  {
+    "id": "20261210-154247-dc15",
+    "date": "2026-12-10",
+    "time": "15:42:47",
+    "thumb": "images/thumbs/2026-12-10/20261210-154247-dc15.jpg",
+    "image": "images/2026-12-10/20261210-154247-dc15.jpg",
+    "large": "images/large/2026-12-10/20261210-154247-dc15.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying in bed, looking at a screen. They are resting their head on a pillow with a dark headboard behind them.",
+    "emotion": "Neutral",
+    "valence": "-0.28",
+    "arousal": "-0.05"
   }
 ]
