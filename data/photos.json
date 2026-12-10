@@ -9270,5 +9270,19 @@
     "emotion": "Neutral",
     "valence": "-0.41",
     "arousal": "0.04"
+  },
+  {
+    "id": "20261210-151135-95f7",
+    "date": "2026-12-10",
+    "time": "15:11:35",
+    "thumb": "images/thumbs/2026-12-10/20261210-151135-95f7.jpg",
+    "image": "images/2026-12-10/20261210-151135-95f7.jpg",
+    "large": "images/large/2026-12-10/20261210-151135-95f7.jpg",
+    "doing": "doing research",
+    "category": null,
+    "description": "This is a girl sitting on a bed, holding her face with her hand. She is wearing glasses and has her hair partially covering her face.",
+    "emotion": "Sadness",
+    "valence": "-0.59",
+    "arousal": "-0.13"
   }
 ]
