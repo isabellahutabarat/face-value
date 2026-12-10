@@ -9032,5 +9032,19 @@
     "emotion": "Anger",
     "valence": "-0.31",
     "arousal": "0.01"
+  },
+  {
+    "id": "20261209-200956-1685",
+    "date": "2026-12-09",
+    "time": "20:09:56",
+    "thumb": "images/thumbs/2026-12-09/20261209-200956-1685.jpg",
+    "image": "images/2026-12-09/20261209-200956-1685.jpg",
+    "large": "images/large/2026-12-09/20261209-200956-1685.jpg",
+    "doing": "eating dinner",
+    "category": "eating",
+    "description": "This is a person holding a mug and drinking from it while standing in a room. They are looking to the side with a ponytail.",
+    "emotion": "Neutral",
+    "valence": "0.06",
+    "arousal": "-0.10"
   }
 ]
