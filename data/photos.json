@@ -9172,5 +9172,19 @@
     "emotion": "Neutral",
     "valence": "-0.31",
     "arousal": "-0.02"
+  },
+  {
+    "id": "20261210-132324-e98b",
+    "date": "2026-12-10",
+    "time": "13:23:24",
+    "thumb": "images/thumbs/2026-12-10/20261210-132324-e98b.jpg",
+    "image": "images/2026-12-10/20261210-132324-e98b.jpg",
+    "large": "images/large/2026-12-10/20261210-132324-e98b.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person lying in bed with their head on a pillow. They are looking down at a device held in their hands.",
+    "emotion": "Neutral",
+    "valence": "-0.21",
+    "arousal": "-0.08"
   }
 ]
