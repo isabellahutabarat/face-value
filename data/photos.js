@@ -9159,5 +9159,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.45",
     "arousal": "-0.01"
+  },
+  {
+    "id": "20261210-131136-95e5",
+    "date": "2026-12-10",
+    "time": "13:11:36",
+    "thumb": "images/thumbs/2026-12-10/20261210-131136-95e5.jpg",
+    "image": "images/2026-12-10/20261210-131136-95e5.jpg",
+    "large": "images/large/2026-12-10/20261210-131136-95e5.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying on a bed with pillows. They are looking directly at the camera with their eyes closed.",
+    "emotion": "Neutral",
+    "valence": "-0.31",
+    "arousal": "-0.02"
   }
 ];
