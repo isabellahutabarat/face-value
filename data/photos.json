@@ -9074,5 +9074,19 @@
     "emotion": "Neutral",
     "valence": "-0.29",
     "arousal": "-0.28"
+  },
+  {
+    "id": "20261209-213240-177e",
+    "date": "2026-12-09",
+    "time": "21:32:40",
+    "thumb": "images/thumbs/2026-12-09/20261209-213240-177e.jpg",
+    "image": "images/2026-12-09/20261209-213240-177e.jpg",
+    "large": "images/large/2026-12-09/20261209-213240-177e.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying on a bed in a room, with their head resting on a pillow. They are looking towards the camera with a slight expression.",
+    "emotion": "Contempt",
+    "valence": "-0.11",
+    "arousal": "0.17"
   }
 ]
