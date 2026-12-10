@@ -9285,5 +9285,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.59",
     "arousal": "-0.13"
+  },
+  {
+    "id": "20261210-152403-57d8",
+    "date": "2026-12-10",
+    "time": "15:24:03",
+    "thumb": "images/thumbs/2026-12-10/20261210-152403-57d8.jpg",
+    "image": "images/2026-12-10/20261210-152403-57d8.jpg",
+    "large": "images/large/2026-12-10/20261210-152403-57d8.jpg",
+    "doing": "reserach",
+    "category": null,
+    "description": "This is a person lying on a bed with their head resting against a padded headboard. They are looking down at something in front of them, wearing glasses.",
+    "emotion": "Surprise",
+    "valence": "-0.20",
+    "arousal": "0.10"
   }
 ];
