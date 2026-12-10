@@ -9313,5 +9313,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.28",
     "arousal": "-0.05"
+  },
+  {
+    "id": "20261210-160038-3186",
+    "date": "2026-12-10",
+    "time": "16:00:38",
+    "thumb": "images/thumbs/2026-12-10/20261210-160038-3186.jpg",
+    "image": "images/2026-12-10/20261210-160038-3186.jpg",
+    "large": "images/large/2026-12-10/20261210-160038-3186.jpg",
+    "doing": "thinking out loud",
+    "category": null,
+    "description": "This is a person looking upwards at a ceiling. They are raising their hands towards the space above.",
+    "emotion": "Surprise",
+    "valence": "-0.02",
+    "arousal": "0.41"
   }
 ];
