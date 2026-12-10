@@ -9256,5 +9256,19 @@
     "emotion": "Neutral",
     "valence": "-0.18",
     "arousal": "-0.06"
+  },
+  {
+    "id": "20261210-145424-c55a",
+    "date": "2026-12-10",
+    "time": "14:54:24",
+    "thumb": "images/thumbs/2026-12-10/20261210-145424-c55a.jpg",
+    "image": "images/2026-12-10/20261210-145424-c55a.jpg",
+    "large": "images/large/2026-12-10/20261210-145424-c55a.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying on a bed with a pillow behind them. They are looking down with their eyes closed.",
+    "emotion": "Neutral",
+    "valence": "-0.41",
+    "arousal": "0.04"
   }
 ]
