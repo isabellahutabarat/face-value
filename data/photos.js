@@ -9061,5 +9061,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Surprise",
     "valence": "-0.02",
     "arousal": "0.11"
+  },
+  {
+    "id": "20261209-211328-70b3",
+    "date": "2026-12-09",
+    "time": "21:13:28",
+    "thumb": "images/thumbs/2026-12-09/20261209-211328-70b3.jpg",
+    "image": "images/2026-12-09/20261209-211328-70b3.jpg",
+    "large": "images/large/2026-12-09/20261209-211328-70b3.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person lying down against a wall with their hair pulled back. They are looking towards the camera with a slight frown.",
+    "emotion": "Neutral",
+    "valence": "-0.29",
+    "arousal": "-0.28"
   }
 ];
