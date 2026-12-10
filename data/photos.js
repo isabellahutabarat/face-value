@@ -9215,5 +9215,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.36",
     "arousal": "-0.15"
+  },
+  {
+    "id": "20261210-140616-93a6",
+    "date": "2026-12-10",
+    "time": "14:06:16",
+    "thumb": "images/thumbs/2026-12-10/20261210-140616-93a6.jpg",
+    "image": "images/2026-12-10/20261210-140616-93a6.jpg",
+    "large": "images/large/2026-12-10/20261210-140616-93a6.jpg",
+    "doing": "making presentation",
+    "category": null,
+    "description": "This is a girl looking at the camera in a room. She is wearing glasses and has her hair pulled back from her face.",
+    "emotion": "Neutral",
+    "valence": "-0.32",
+    "arousal": "0.07"
   }
 ];
