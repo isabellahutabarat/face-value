@@ -9243,5 +9243,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.22",
     "arousal": "-0.05"
+  },
+  {
+    "id": "20261210-143814-2e66",
+    "date": "2026-12-10",
+    "time": "14:38:14",
+    "thumb": "images/thumbs/2026-12-10/20261210-143814-2e66.jpg",
+    "image": "images/2026-12-10/20261210-143814-2e66.jpg",
+    "large": "images/large/2026-12-10/20261210-143814-2e66.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying in bed with their head resting on a pillow. They are looking down at a device in their hands.",
+    "emotion": "Neutral",
+    "valence": "-0.18",
+    "arousal": "-0.06"
   }
 ];
