@@ -9186,5 +9186,19 @@
     "emotion": "Neutral",
     "valence": "-0.21",
     "arousal": "-0.08"
+  },
+  {
+    "id": "20261210-133716-0dc6",
+    "date": "2026-12-10",
+    "time": "13:37:16",
+    "thumb": "images/thumbs/2026-12-10/20261210-133716-0dc6.jpg",
+    "image": "images/2026-12-10/20261210-133716-0dc6.jpg",
+    "large": "images/large/2026-12-10/20261210-133716-0dc6.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying in bed, holding a small device to their ear.",
+    "emotion": "Surprise",
+    "valence": "-0.14",
+    "arousal": "0.23"
   }
 ]
