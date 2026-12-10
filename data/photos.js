@@ -9103,5 +9103,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Anger",
     "valence": "-0.12",
     "arousal": "0.05"
+  },
+  {
+    "id": "20261209-220223-f73c",
+    "date": "2026-12-09",
+    "time": "22:02:23",
+    "thumb": "images/thumbs/2026-12-09/20261209-220223-f73c.jpg",
+    "image": "images/2026-12-09/20261209-220223-f73c.jpg",
+    "large": "images/large/2026-12-09/20261209-220223-f73c.jpg",
+    "doing": "reading",
+    "category": "work",
+    "description": "This is a person sitting in a room, looking towards the camera with a neutral expression. They are positioned in front of a wall with a shelf above them.",
+    "emotion": "Neutral",
+    "valence": "-0.28",
+    "arousal": "-0.10"
   }
 ];
