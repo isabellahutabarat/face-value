@@ -9327,5 +9327,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Surprise",
     "valence": "-0.02",
     "arousal": "0.41"
+  },
+  {
+    "id": "20261210-162533-a6a3",
+    "date": "2026-12-10",
+    "time": "16:25:33",
+    "thumb": "images/thumbs/2026-12-10/20261210-162533-a6a3.jpg",
+    "image": "images/2026-12-10/20261210-162533-a6a3.jpg",
+    "large": "images/large/2026-12-10/20261210-162533-a6a3.jpg",
+    "doing": "researching",
+    "category": "work",
+    "description": "This is a person looking at the camera from inside a room. They have their hair pulled back into a bun and are holding a phone."
   }
 ];
