@@ -9089,5 +9089,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Contempt",
     "valence": "-0.11",
     "arousal": "0.17"
+  },
+  {
+    "id": "20261209-214524-9661",
+    "date": "2026-12-09",
+    "time": "21:45:24",
+    "thumb": "images/thumbs/2026-12-09/20261209-214524-9661.jpg",
+    "image": "images/2026-12-09/20261209-214524-9661.jpg",
+    "large": "images/large/2026-12-09/20261209-214524-9661.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying in bed against a wall. They are looking towards the camera with a neutral expression.",
+    "emotion": "Anger",
+    "valence": "-0.12",
+    "arousal": "0.05"
   }
 ];
