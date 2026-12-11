@@ -9501,5 +9501,19 @@
     "doing": "in class",
     "category": "class",
     "description": "This is a girl sitting at a wooden table in an office. She is wearing a camouflage sweatshirt and appears to be looking down."
+  },
+  {
+    "id": "20261211-114837-6e68",
+    "date": "2026-12-11",
+    "time": "11:48:37",
+    "thumb": "images/thumbs/2026-12-11/20261211-114837-6e68.jpg",
+    "image": "images/2026-12-11/20261211-114837-6e68.jpg",
+    "large": "images/large/2026-12-11/20261211-114837-6e68.jpg",
+    "doing": "in class",
+    "category": "class",
+    "description": "This is a person looking at the camera in a room. They are wearing a camouflage shirt and sitting with their hands in their lap.",
+    "emotion": "Sadness",
+    "valence": "-0.38",
+    "arousal": "-0.13"
   }
 ]
