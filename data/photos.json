@@ -9351,5 +9351,19 @@
     "emotion": "Neutral",
     "valence": "-0.13",
     "arousal": "-0.04"
+  },
+  {
+    "id": "20261211-002628-1cc1",
+    "date": "2026-12-11",
+    "time": "00:26:28",
+    "thumb": "images/thumbs/2026-12-11/20261211-002628-1cc1.jpg",
+    "image": "images/2026-12-11/20261211-002628-1cc1.jpg",
+    "large": "images/large/2026-12-11/20261211-002628-1cc1.jpg",
+    "doing": "research",
+    "category": null,
+    "description": "This is a person lying in bed with their eyes closed. They are holding a pillow to their face and have headphones on.",
+    "emotion": "Neutral",
+    "valence": "-0.41",
+    "arousal": "-0.26"
   }
 ]
