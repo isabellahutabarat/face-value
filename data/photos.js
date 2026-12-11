@@ -9366,5 +9366,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.41",
     "arousal": "-0.26"
+  },
+  {
+    "id": "20261211-003738-f3e2",
+    "date": "2026-12-11",
+    "time": "00:37:38",
+    "thumb": "images/thumbs/2026-12-11/20261211-003738-f3e2.jpg",
+    "image": "images/2026-12-11/20261211-003738-f3e2.jpg",
+    "large": "images/large/2026-12-11/20261211-003738-f3e2.jpg",
+    "doing": "reading",
+    "category": "work",
+    "description": "This is a person lying in bed with their eyes closed and hand near their face. They are resting their head on a pillow with a dark headboard behind them.",
+    "emotion": "Sadness",
+    "valence": "-0.31",
+    "arousal": "-0.21"
   }
 ];
