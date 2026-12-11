@@ -9337,5 +9337,19 @@
     "doing": "researching",
     "category": "work",
     "description": "This is a person looking at the camera from inside a room. They have their hair pulled back into a bun and are holding a phone."
+  },
+  {
+    "id": "20261211-000457-4d6c",
+    "date": "2026-12-11",
+    "time": "00:04:57",
+    "thumb": "images/thumbs/2026-12-11/20261211-000457-4d6c.jpg",
+    "image": "images/2026-12-11/20261211-000457-4d6c.jpg",
+    "large": "images/large/2026-12-11/20261211-000457-4d6c.jpg",
+    "doing": "sitting down",
+    "category": null,
+    "description": "This is a person raising their hand towards the ceiling in a room. They are looking upwards with their hand outstretched.",
+    "emotion": "Neutral",
+    "valence": "-0.13",
+    "arousal": "-0.04"
   }
 ]
