@@ -9476,5 +9476,19 @@
     "emotion": "Surprise",
     "valence": "0.05",
     "arousal": "0.18"
+  },
+  {
+    "id": "20261211-110957-824b",
+    "date": "2026-12-11",
+    "time": "11:09:57",
+    "thumb": "images/thumbs/2026-12-11/20261211-110957-824b.jpg",
+    "image": "images/2026-12-11/20261211-110957-824b.jpg",
+    "large": "images/large/2026-12-11/20261211-110957-824b.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl sitting at a table in a room, looking directly at the camera. She is wearing a camouflage sweatshirt and appears to be holding a metal object in her hands.",
+    "emotion": "Sadness",
+    "valence": "-0.39",
+    "arousal": "-0.01"
   }
 ]
