@@ -9380,5 +9380,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.31",
     "arousal": "-0.21"
+  },
+  {
+    "id": "20261211-005335-bd13",
+    "date": "2026-12-11",
+    "time": "00:53:35",
+    "thumb": "images/thumbs/2026-12-11/20261211-005335-bd13.jpg",
+    "image": "images/2026-12-11/20261211-005335-bd13.jpg",
+    "large": "images/large/2026-12-11/20261211-005335-bd13.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person lying on a bed with pillows in a room. They are looking down at something in front of them."
   }
 ];
