@@ -9402,5 +9402,27 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "away from computer",
     "category": null,
     "description": "This is a person standing in a room, looking towards the right. They are wearing a jacket and appear to be walking."
+  },
+  {
+    "id": "20261211-013124-d507",
+    "date": "2026-12-11",
+    "time": "01:31:24",
+    "thumb": "images/thumbs/2026-12-11/20261211-013124-d507.jpg",
+    "image": "images/2026-12-11/20261211-013124-d507.jpg",
+    "large": "images/large/2026-12-11/20261211-013124-d507.jpg",
+    "doing": "doing wirk",
+    "category": null,
+    "description": "This is a person lying in bed, wearing glasses and headphones, and looking at a device."
+  },
+  {
+    "id": "20261211-014211-842f",
+    "date": "2026-12-11",
+    "time": "01:42:11",
+    "thumb": "images/thumbs/2026-12-11/20261211-014211-842f.jpg",
+    "image": "images/2026-12-11/20261211-014211-842f.jpg",
+    "large": "images/large/2026-12-11/20261211-014211-842f.jpg",
+    "doing": "le",
+    "category": null,
+    "description": "This is a person sitting in bed, looking at a screen with headphones on."
   }
 ];
