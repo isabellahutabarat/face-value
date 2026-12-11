@@ -9463,5 +9463,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.20",
     "arousal": "-0.29"
+  },
+  {
+    "id": "20261211-104119-a33c",
+    "date": "2026-12-11",
+    "time": "10:41:19",
+    "thumb": "images/thumbs/2026-12-11/20261211-104119-a33c.jpg",
+    "image": "images/2026-12-11/20261211-104119-a33c.jpg",
+    "large": "images/large/2026-12-11/20261211-104119-a33c.jpg",
+    "doing": "in class presentations",
+    "category": null,
+    "description": "This is a person looking at the camera from inside a room. They are looking upwards towards a ceiling with lights.",
+    "emotion": "Surprise",
+    "valence": "0.05",
+    "arousal": "0.18"
   }
 ];
