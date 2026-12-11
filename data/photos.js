@@ -9424,5 +9424,16 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "le",
     "category": null,
     "description": "This is a person sitting in bed, looking at a screen with headphones on."
+  },
+  {
+    "id": "20261211-092832-15ed",
+    "date": "2026-12-11",
+    "time": "09:28:32",
+    "thumb": "images/thumbs/2026-12-11/20261211-092832-15ed.jpg",
+    "image": "images/2026-12-11/20261211-092832-15ed.jpg",
+    "large": "images/large/2026-12-11/20261211-092832-15ed.jpg",
+    "doing": "in class",
+    "category": "class",
+    "description": "This is a person leaning against a surface with a textured object in front of them. They are looking at the object."
   }
 ];
