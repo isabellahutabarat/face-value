@@ -9529,5 +9529,19 @@
     "emotion": "Sadness",
     "valence": "-0.35",
     "arousal": "-0.12"
+  },
+  {
+    "id": "20261211-122742-d909",
+    "date": "2026-12-11",
+    "time": "12:27:42",
+    "thumb": "images/thumbs/2026-12-11/20261211-122742-d909.jpg",
+    "image": "images/2026-12-11/20261211-122742-d909.jpg",
+    "large": "images/large/2026-12-11/20261211-122742-d909.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person looking at the camera while wearing headphones. They are sitting in a room with a dark background and a shelf visible in the distance.",
+    "emotion": "Sadness",
+    "valence": "-0.47",
+    "arousal": "-0.36"
   }
 ]
