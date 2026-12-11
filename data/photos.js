@@ -9435,5 +9435,33 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "in class",
     "category": "class",
     "description": "This is a person leaning against a surface with a textured object in front of them. They are looking at the object."
+  },
+  {
+    "id": "20261211-100740-7f58",
+    "date": "2026-12-11",
+    "time": "10:07:40",
+    "thumb": "images/thumbs/2026-12-11/20261211-100740-7f58.jpg",
+    "image": "images/2026-12-11/20261211-100740-7f58.jpg",
+    "large": "images/large/2026-12-11/20261211-100740-7f58.jpg",
+    "doing": "in class",
+    "category": "class",
+    "description": "This is a girl sitting in a room with a dark background, wearing a camouflage jacket and looking down. She is holding a small stepladder with her hand.",
+    "emotion": "Disgust",
+    "valence": "-0.21",
+    "arousal": "0.14"
+  },
+  {
+    "id": "20261211-103004-213b",
+    "date": "2026-12-11",
+    "time": "10:30:04",
+    "thumb": "images/thumbs/2026-12-11/20261211-103004-213b.jpg",
+    "image": "images/2026-12-11/20261211-103004-213b.jpg",
+    "large": "images/large/2026-12-11/20261211-103004-213b.jpg",
+    "doing": "in class",
+    "category": "class",
+    "description": "This is a person sitting at a desk, looking down with their mouth slightly open. They are in a room with a dark background and various objects visible in the distance.",
+    "emotion": "Sadness",
+    "valence": "-0.20",
+    "arousal": "-0.29"
   }
 ];
