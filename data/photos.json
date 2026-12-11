@@ -9515,5 +9515,19 @@
     "emotion": "Sadness",
     "valence": "-0.38",
     "arousal": "-0.13"
+  },
+  {
+    "id": "20261211-120738-165f",
+    "date": "2026-12-11",
+    "time": "12:07:38",
+    "thumb": "images/thumbs/2026-12-11/20261211-120738-165f.jpg",
+    "image": "images/2026-12-11/20261211-120738-165f.jpg",
+    "large": "images/large/2026-12-11/20261211-120738-165f.jpg",
+    "doing": "working",
+    "category": "work",
+    "description": "This is a person sitting in a chair, looking directly at the camera. They are positioned in a room with a ceiling light and a ventilation unit above them.",
+    "emotion": "Sadness",
+    "valence": "-0.35",
+    "arousal": "-0.12"
   }
 ]
