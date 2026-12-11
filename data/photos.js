@@ -9391,5 +9391,16 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "on my phone",
     "category": "phone",
     "description": "This is a person lying on a bed with pillows in a room. They are looking down at something in front of them."
+  },
+  {
+    "id": "20261211-011328-5c3c",
+    "date": "2026-12-11",
+    "time": "01:13:28",
+    "thumb": "images/thumbs/2026-12-11/20261211-011328-5c3c.jpg",
+    "image": "images/2026-12-11/20261211-011328-5c3c.jpg",
+    "large": "images/large/2026-12-11/20261211-011328-5c3c.jpg",
+    "doing": "away from computer",
+    "category": null,
+    "description": "This is a person standing in a room, looking towards the right. They are wearing a jacket and appear to be walking."
   }
 ];
