@@ -9599,5 +9599,19 @@
     "emotion": "Neutral",
     "valence": "-0.19",
     "arousal": "0.02"
+  },
+  {
+    "id": "20261211-221455-3fb5",
+    "date": "2026-12-11",
+    "time": "22:14:55",
+    "thumb": "images/thumbs/2026-12-11/20261211-221455-3fb5.jpg",
+    "image": "images/2026-12-11/20261211-221455-3fb5.jpg",
+    "large": "images/large/2026-12-11/20261211-221455-3fb5.jpg",
+    "doing": "watching",
+    "category": null,
+    "description": "This is a person lying in a bed with another person, and they are both looking down. The person is lying on a bed with a cushion and a large pillow.",
+    "emotion": "Neutral",
+    "valence": "0.06",
+    "arousal": "-0.15"
   }
 ]
