@@ -9810,5 +9810,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "0.03",
     "arousal": "-0.22"
+  },
+  {
+    "id": "20261212-021726-c78b",
+    "date": "2026-12-12",
+    "time": "02:17:26",
+    "thumb": "images/thumbs/2026-12-12/20261212-021726-c78b.jpg",
+    "image": "images/2026-12-12/20261212-021726-c78b.jpg",
+    "large": "images/large/2026-12-12/20261212-021726-c78b.jpg",
+    "doing": "watching a show",
+    "category": "shows",
+    "description": "This is a pair of people lying on a bed. They are both smiling and looking at the camera.",
+    "emotion": "Happiness",
+    "valence": "0.84",
+    "arousal": "0.14"
   }
 ];
