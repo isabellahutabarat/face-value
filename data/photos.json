@@ -9753,5 +9753,19 @@
     "emotion": "Sadness",
     "valence": "-0.19",
     "arousal": "-0.17"
+  },
+  {
+    "id": "20261212-012320-db4a",
+    "date": "2026-12-12",
+    "time": "01:23:20",
+    "thumb": "images/thumbs/2026-12-12/20261212-012320-db4a.jpg",
+    "image": "images/2026-12-12/20261212-012320-db4a.jpg",
+    "large": "images/large/2026-12-12/20261212-012320-db4a.jpg",
+    "doing": "watching",
+    "category": null,
+    "description": "This is a girl lying in bed with her eyes closed. She is looking down at something in her lap.",
+    "emotion": "Neutral",
+    "valence": "-0.18",
+    "arousal": "-0.18"
   }
 ]
