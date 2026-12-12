@@ -9823,5 +9823,19 @@
     "emotion": "Happiness",
     "valence": "0.84",
     "arousal": "0.14"
+  },
+  {
+    "id": "20261212-023000-ea28",
+    "date": "2026-12-12",
+    "time": "02:30:00",
+    "thumb": "images/thumbs/2026-12-12/20261212-023000-ea28.jpg",
+    "image": "images/2026-12-12/20261212-023000-ea28.jpg",
+    "large": "images/large/2026-12-12/20261212-023000-ea28.jpg",
+    "doing": "watching the body",
+    "category": null,
+    "description": "This is a person lying in bed with another person, both with their hands resting on their faces. The scene is set in a room with a bed and a dark object in the background.",
+    "emotion": "Neutral",
+    "valence": "-0.19",
+    "arousal": "-0.05"
   }
 ]
