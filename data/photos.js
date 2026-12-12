@@ -9642,5 +9642,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.07",
     "arousal": "-0.03"
+  },
+  {
+    "id": "20261211-230542-57aa",
+    "date": "2026-12-11",
+    "time": "23:05:42",
+    "thumb": "images/thumbs/2026-12-11/20261211-230542-57aa.jpg",
+    "image": "images/2026-12-11/20261211-230542-57aa.jpg",
+    "large": "images/large/2026-12-11/20261211-230542-57aa.jpg",
+    "doing": "watching show",
+    "category": "shows",
+    "description": "This is a person lying on a bed with another person, covered by a camouflage blanket. They are looking towards the camera with a neutral expression.",
+    "emotion": "Sadness",
+    "valence": "-0.40",
+    "arousal": "-0.42"
   }
 ];
