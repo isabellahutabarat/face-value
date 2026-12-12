@@ -9838,5 +9838,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.19",
     "arousal": "-0.05"
+  },
+  {
+    "id": "20261212-140017-9279",
+    "date": "2026-12-12",
+    "time": "14:00:17",
+    "thumb": "images/thumbs/2026-12-12/20261212-140017-9279.jpg",
+    "image": "images/2026-12-12/20261212-140017-9279.jpg",
+    "large": "images/large/2026-12-12/20261212-140017-9279.jpg",
+    "doing": "texting",
+    "category": "phone",
+    "description": "This is a girl holding glasses up to her eyes while standing in a room. She is looking upwards towards the ceiling.",
+    "emotion": "Neutral",
+    "valence": "-0.04",
+    "arousal": "-0.27"
   }
 ];
