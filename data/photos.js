@@ -9684,5 +9684,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.07",
     "arousal": "0.28"
+  },
+  {
+    "id": "20261212-000211-29d7",
+    "date": "2026-12-12",
+    "time": "00:02:11",
+    "thumb": "images/thumbs/2026-12-12/20261212-000211-29d7.jpg",
+    "image": "images/2026-12-12/20261212-000211-29d7.jpg",
+    "large": "images/large/2026-12-12/20261212-000211-29d7.jpg",
+    "doing": "watching the body",
+    "category": null,
+    "description": "This is a person lying on a bed with another person. The person is looking towards the camera with a neutral expression.",
+    "emotion": "Anger",
+    "valence": "-0.09",
+    "arousal": "0.27"
   }
 ];
