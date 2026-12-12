@@ -9558,5 +9558,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.28",
     "arousal": "-0.04"
+  },
+  {
+    "id": "20261211-213509-a922",
+    "date": "2026-12-11",
+    "time": "21:35:09",
+    "thumb": "images/thumbs/2026-12-11/20261211-213509-a922.jpg",
+    "image": "images/2026-12-11/20261211-213509-a922.jpg",
+    "large": "images/large/2026-12-11/20261211-213509-a922.jpg",
+    "doing": "watching the body",
+    "category": null,
+    "description": "This is a person lying in a bed with another person, looking at the camera.",
+    "emotion": "Neutral",
+    "valence": "-0.10",
+    "arousal": "-0.14"
   }
 ];
