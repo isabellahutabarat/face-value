@@ -9544,5 +9544,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.47",
     "arousal": "-0.36"
+  },
+  {
+    "id": "20261211-212138-9696",
+    "date": "2026-12-11",
+    "time": "21:21:38",
+    "thumb": "images/thumbs/2026-12-11/20261211-212138-9696.jpg",
+    "image": "images/2026-12-11/20261211-212138-9696.jpg",
+    "large": "images/large/2026-12-11/20261211-212138-9696.jpg",
+    "doing": "talking to my sister",
+    "category": null,
+    "description": "This is a person lying on a bed in a room. The person is looking down with their hands near their face.",
+    "emotion": "Sadness",
+    "valence": "-0.28",
+    "arousal": "-0.04"
   }
 ];
