@@ -9768,5 +9768,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.18",
     "arousal": "-0.18"
+  },
+  {
+    "id": "20261212-013541-ef6e",
+    "date": "2026-12-12",
+    "time": "01:35:41",
+    "thumb": "images/thumbs/2026-12-12/20261212-013541-ef6e.jpg",
+    "image": "images/2026-12-12/20261212-013541-ef6e.jpg",
+    "large": "images/large/2026-12-12/20261212-013541-ef6e.jpg",
+    "doing": "watching show",
+    "category": "shows",
+    "description": "This is a person lying in bed with another person. They are both looking towards the camera while resting on pillows.",
+    "emotion": "Sadness",
+    "valence": "-0.43",
+    "arousal": "-0.34"
   }
 ];
