@@ -9614,5 +9614,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "0.06",
     "arousal": "-0.15"
+  },
+  {
+    "id": "20261211-222814-00a0",
+    "date": "2026-12-11",
+    "time": "22:28:14",
+    "thumb": "images/thumbs/2026-12-11/20261211-222814-00a0.jpg",
+    "image": "images/2026-12-11/20261211-222814-00a0.jpg",
+    "large": "images/large/2026-12-11/20261211-222814-00a0.jpg",
+    "doing": "watching",
+    "category": null,
+    "description": "This is a person lying in a bed, looking upwards. The person is leaning on a pillow with one hand and appears to be gazing at something above them.",
+    "emotion": "Surprise",
+    "valence": "-0.23",
+    "arousal": "0.29"
   }
 ];
