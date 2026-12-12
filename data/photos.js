@@ -9698,5 +9698,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Anger",
     "valence": "-0.09",
     "arousal": "0.27"
+  },
+  {
+    "id": "20261212-002037-c092",
+    "date": "2026-12-12",
+    "time": "00:20:37",
+    "thumb": "images/thumbs/2026-12-12/20261212-002037-c092.jpg",
+    "image": "images/2026-12-12/20261212-002037-c092.jpg",
+    "large": "images/large/2026-12-12/20261212-002037-c092.jpg",
+    "doing": "watching the body",
+    "category": null,
+    "description": "This is a girl lying on a bed with another person, and she is smiling at the camera. The two people are surrounded by pillows and blankets in a darkened room.",
+    "emotion": "Happiness",
+    "valence": "0.78",
+    "arousal": "0.03"
   }
 ];
