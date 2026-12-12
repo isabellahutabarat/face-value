@@ -9585,5 +9585,19 @@
     "emotion": "Neutral",
     "valence": "-0.16",
     "arousal": "-0.27"
+  },
+  {
+    "id": "20261211-220331-0903",
+    "date": "2026-12-11",
+    "time": "22:03:31",
+    "thumb": "images/thumbs/2026-12-11/20261211-220331-0903.jpg",
+    "image": "images/2026-12-11/20261211-220331-0903.jpg",
+    "large": "images/large/2026-12-11/20261211-220331-0903.jpg",
+    "doing": "watching show",
+    "category": "shows",
+    "description": "This is a person lying on a bed with another person. The person is looking down with their eyes closed.",
+    "emotion": "Neutral",
+    "valence": "-0.19",
+    "arousal": "0.02"
   }
 ]
