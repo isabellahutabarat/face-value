@@ -9655,5 +9655,19 @@
     "emotion": "Sadness",
     "valence": "-0.40",
     "arousal": "-0.42"
+  },
+  {
+    "id": "20261211-232402-73cd",
+    "date": "2026-12-11",
+    "time": "23:24:02",
+    "thumb": "images/thumbs/2026-12-11/20261211-232402-73cd.jpg",
+    "image": "images/2026-12-11/20261211-232402-73cd.jpg",
+    "large": "images/large/2026-12-11/20261211-232402-73cd.jpg",
+    "doing": "watching a show",
+    "category": "shows",
+    "description": "This is a girl lying in bed, with her eyes closed. She is holding her hand up to her face.",
+    "emotion": "Neutral",
+    "valence": "-0.25",
+    "arousal": "0.04"
   }
 ]
