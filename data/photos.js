@@ -9670,5 +9670,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.25",
     "arousal": "0.04"
+  },
+  {
+    "id": "20261211-234344-17fd",
+    "date": "2026-12-11",
+    "time": "23:43:44",
+    "thumb": "images/thumbs/2026-12-11/20261211-234344-17fd.jpg",
+    "image": "images/2026-12-11/20261211-234344-17fd.jpg",
+    "large": "images/large/2026-12-11/20261211-234344-17fd.jpg",
+    "doing": "netflix",
+    "category": null,
+    "description": "This is a person lying on a bed with another person, and they are both looking at the camera. The person on the bed is leaning on the other person’s shoulder.",
+    "emotion": "Neutral",
+    "valence": "-0.07",
+    "arousal": "0.28"
   }
 ];
