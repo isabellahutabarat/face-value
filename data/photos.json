@@ -9627,5 +9627,19 @@
     "emotion": "Surprise",
     "valence": "-0.23",
     "arousal": "0.29"
+  },
+  {
+    "id": "20261211-224803-c5b8",
+    "date": "2026-12-11",
+    "time": "22:48:03",
+    "thumb": "images/thumbs/2026-12-11/20261211-224803-c5b8.jpg",
+    "image": "images/2026-12-11/20261211-224803-c5b8.jpg",
+    "large": "images/large/2026-12-11/20261211-224803-c5b8.jpg",
+    "doing": "watching",
+    "category": null,
+    "description": "This is a person sleeping in a bed. They are lying on their side with their eyes closed and a hand resting on another person’s arm.",
+    "emotion": "Neutral",
+    "valence": "-0.07",
+    "arousal": "-0.03"
   }
 ]
