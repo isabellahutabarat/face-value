@@ -10192,5 +10192,19 @@
     "doing": "doing work",
     "category": "work",
     "description": "This is a person holding a glass in front of their face. They are standing in a dark room against a wall."
+  },
+  {
+    "id": "20261214-170310-996d",
+    "date": "2026-12-14",
+    "time": "17:03:10",
+    "thumb": "images/thumbs/2026-12-14/20261214-170310-996d.jpg",
+    "image": "images/2026-12-14/20261214-170310-996d.jpg",
+    "large": "images/large/2026-12-14/20261214-170310-996d.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person looking towards the camera against a dark background. They are partially obscured by their own hair.",
+    "emotion": "Neutral",
+    "valence": "-0.04",
+    "arousal": "-0.04"
   }
 ]
