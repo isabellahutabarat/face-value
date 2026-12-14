@@ -10246,5 +10246,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "0.04",
     "arousal": "-0.25"
+  },
+  {
+    "id": "20261214-181443-1e0c",
+    "date": "2026-12-14",
+    "time": "18:14:43",
+    "thumb": "images/thumbs/2026-12-14/20261214-181443-1e0c.jpg",
+    "image": "images/2026-12-14/20261214-181443-1e0c.jpg",
+    "large": "images/large/2026-12-14/20261214-181443-1e0c.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person lying in bed with their eyes closed. They are looking down at something in the dark room.",
+    "emotion": "Sadness",
+    "valence": "-0.29",
+    "arousal": "-0.16"
   }
 ];
