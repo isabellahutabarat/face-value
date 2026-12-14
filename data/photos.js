@@ -10218,5 +10218,19 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "doing work",
     "category": "work",
     "description": "This is a person standing in front of a wall, with their head and shoulders visible. They are looking up towards the top of the frame."
+  },
+  {
+    "id": "20261214-174048-7c3c",
+    "date": "2026-12-14",
+    "time": "17:40:48",
+    "thumb": "images/thumbs/2026-12-14/20261214-174048-7c3c.jpg",
+    "image": "images/2026-12-14/20261214-174048-7c3c.jpg",
+    "large": "images/large/2026-12-14/20261214-174048-7c3c.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl lying in bed with her head up, looking at the camera with her hand near her mouth.",
+    "emotion": "Sadness",
+    "valence": "-0.35",
+    "arousal": "-0.09"
   }
 ];
