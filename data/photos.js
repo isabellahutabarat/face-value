@@ -10073,5 +10073,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.35",
     "arousal": "-0.04"
+  },
+  {
+    "id": "20261214-144650-8a59",
+    "date": "2026-12-14",
+    "time": "14:46:50",
+    "thumb": "images/thumbs/2026-12-14/20261214-144650-8a59.jpg",
+    "image": "images/2026-12-14/20261214-144650-8a59.jpg",
+    "large": "images/large/2026-12-14/20261214-144650-8a59.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person with their eyes closed, standing in front of a pale wall.",
+    "emotion": "Sadness",
+    "valence": "-0.17",
+    "arousal": "-0.29"
   }
 ];
