@@ -10274,5 +10274,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.28",
     "arousal": "-0.24"
+  },
+  {
+    "id": "20261214-184305-9af8",
+    "date": "2026-12-14",
+    "time": "18:43:05",
+    "thumb": "images/thumbs/2026-12-14/20261214-184305-9af8.jpg",
+    "image": "images/2026-12-14/20261214-184305-9af8.jpg",
+    "large": "images/large/2026-12-14/20261214-184305-9af8.jpg",
+    "doing": "on pinterest",
+    "category": null,
+    "description": "This is a girl lying in bed with her head on a pillow. She is looking directly at the camera with a neutral expression.",
+    "emotion": "Neutral",
+    "valence": "-0.34",
+    "arousal": "0.05"
   }
 ];
