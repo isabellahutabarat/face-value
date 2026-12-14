@@ -10031,5 +10031,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.28",
     "arousal": "0.14"
+  },
+  {
+    "id": "20261214-135458-d14c",
+    "date": "2026-12-14",
+    "time": "13:54:58",
+    "thumb": "images/thumbs/2026-12-14/20261214-135458-d14c.jpg",
+    "image": "images/2026-12-14/20261214-135458-d14c.jpg",
+    "large": "images/large/2026-12-14/20261214-135458-d14c.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person standing in a room, looking at the camera with a slight smile. They are positioned in front of a window with a plant and a clock on the wall.",
+    "emotion": "Neutral",
+    "valence": "-0.04",
+    "arousal": "-0.12"
   }
 ];
