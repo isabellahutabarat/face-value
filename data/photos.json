@@ -9865,5 +9865,19 @@
     "emotion": "Sadness",
     "valence": "-0.48",
     "arousal": "-0.04"
+  },
+  {
+    "id": "20261214-104930-3a1f",
+    "date": "2026-12-14",
+    "time": "10:49:30",
+    "thumb": "images/thumbs/2026-12-14/20261214-104930-3a1f.jpg",
+    "image": "images/2026-12-14/20261214-104930-3a1f.jpg",
+    "large": "images/large/2026-12-14/20261214-104930-3a1f.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person sitting in a room, looking at a device. They are holding a pillow with them.",
+    "emotion": "Neutral",
+    "valence": "-0.14",
+    "arousal": "-0.11"
   }
 ]
