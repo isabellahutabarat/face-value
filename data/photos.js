@@ -9922,5 +9922,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Surprise",
     "valence": "-0.36",
     "arousal": "0.26"
+  },
+  {
+    "id": "20261214-115810-179b",
+    "date": "2026-12-14",
+    "time": "11:58:10",
+    "thumb": "images/thumbs/2026-12-14/20261214-115810-179b.jpg",
+    "image": "images/2026-12-14/20261214-115810-179b.jpg",
+    "large": "images/large/2026-12-14/20261214-115810-179b.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a towel resting on a wall next to a framed picture and a shelf. The picture is angled on the wall and a shelf is positioned above it."
   }
 ];
