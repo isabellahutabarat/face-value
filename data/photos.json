@@ -9988,5 +9988,19 @@
     "emotion": "Neutral",
     "valence": "-0.30",
     "arousal": "-0.12"
+  },
+  {
+    "id": "20261214-131104-5fea",
+    "date": "2026-12-14",
+    "time": "13:11:04",
+    "thumb": "images/thumbs/2026-12-14/20261214-131104-5fea.jpg",
+    "image": "images/2026-12-14/20261214-131104-5fea.jpg",
+    "large": "images/large/2026-12-14/20261214-131104-5fea.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl sitting in a room with a window behind her, wearing headphones. She is looking downwards with her eyes closed.",
+    "emotion": "Neutral",
+    "valence": "-0.16",
+    "arousal": "-0.24"
   }
 ]
