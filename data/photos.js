@@ -9961,5 +9961,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.22",
     "arousal": "-0.11"
+  },
+  {
+    "id": "20261214-124449-1e5f",
+    "date": "2026-12-14",
+    "time": "12:44:49",
+    "thumb": "images/thumbs/2026-12-14/20261214-124449-1e5f.jpg",
+    "image": "images/2026-12-14/20261214-124449-1e5f.jpg",
+    "large": "images/large/2026-12-14/20261214-124449-1e5f.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a girl lying in bed with her eyes closed. She is resting her head on a pillow and appears to be sleeping.",
+    "emotion": "Happiness",
+    "valence": "0.25",
+    "arousal": "-0.01"
   }
 ];
