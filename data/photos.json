@@ -10142,5 +10142,19 @@
     "emotion": "Sadness",
     "valence": "-0.47",
     "arousal": "-0.10"
+  },
+  {
+    "id": "20261214-160332-2498",
+    "date": "2026-12-14",
+    "time": "16:03:32",
+    "thumb": "images/thumbs/2026-12-14/20261214-160332-2498.jpg",
+    "image": "images/2026-12-14/20261214-160332-2498.jpg",
+    "large": "images/large/2026-12-14/20261214-160332-2498.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl lying on a bed, holding a phone up to her face. She is looking at the screen with a neutral expression.",
+    "emotion": "Sadness",
+    "valence": "-0.27",
+    "arousal": "-0.05"
   }
 ]
