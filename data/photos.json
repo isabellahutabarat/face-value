@@ -9893,5 +9893,19 @@
     "emotion": "Sadness",
     "valence": "-0.46",
     "arousal": "-0.24"
+  },
+  {
+    "id": "20261214-112320-913f",
+    "date": "2026-12-14",
+    "time": "11:23:20",
+    "thumb": "images/thumbs/2026-12-14/20261214-112320-913f.jpg",
+    "image": "images/2026-12-14/20261214-112320-913f.jpg",
+    "large": "images/large/2026-12-14/20261214-112320-913f.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl taking a selfie while holding a phone against a wall. She is lying on a bed with a pillow behind her head.",
+    "emotion": "Sadness",
+    "valence": "-0.55",
+    "arousal": "-0.13"
   }
 ]
