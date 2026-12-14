@@ -10016,5 +10016,19 @@
     "emotion": "Sadness",
     "valence": "-0.41",
     "arousal": "-0.38"
+  },
+  {
+    "id": "20261214-133927-18b7",
+    "date": "2026-12-14",
+    "time": "13:39:27",
+    "thumb": "images/thumbs/2026-12-14/20261214-133927-18b7.jpg",
+    "image": "images/2026-12-14/20261214-133927-18b7.jpg",
+    "large": "images/large/2026-12-14/20261214-133927-18b7.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl looking upwards in her room.",
+    "emotion": "Neutral",
+    "valence": "-0.28",
+    "arousal": "0.14"
   }
 ]
