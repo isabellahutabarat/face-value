@@ -9879,5 +9879,19 @@
     "emotion": "Neutral",
     "valence": "-0.14",
     "arousal": "-0.11"
+  },
+  {
+    "id": "20261214-110539-94ff",
+    "date": "2026-12-14",
+    "time": "11:05:39",
+    "thumb": "images/thumbs/2026-12-14/20261214-110539-94ff.jpg",
+    "image": "images/2026-12-14/20261214-110539-94ff.jpg",
+    "large": "images/large/2026-12-14/20261214-110539-94ff.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl lying on a bed in a room. She has her eyes closed and her face is resting on a pillow.",
+    "emotion": "Sadness",
+    "valence": "-0.46",
+    "arousal": "-0.24"
   }
 ]
