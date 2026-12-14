@@ -9975,5 +9975,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Happiness",
     "valence": "0.25",
     "arousal": "-0.01"
+  },
+  {
+    "id": "20261214-125711-6e3f",
+    "date": "2026-12-14",
+    "time": "12:57:11",
+    "thumb": "images/thumbs/2026-12-14/20261214-125711-6e3f.jpg",
+    "image": "images/2026-12-14/20261214-125711-6e3f.jpg",
+    "large": "images/large/2026-12-14/20261214-125711-6e3f.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl looking at the camera in a room. She is standing with her hands in front of her face.",
+    "emotion": "Neutral",
+    "valence": "-0.30",
+    "arousal": "-0.12"
   }
 ];
