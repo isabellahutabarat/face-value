@@ -10259,5 +10259,19 @@
     "emotion": "Sadness",
     "valence": "-0.29",
     "arousal": "-0.16"
+  },
+  {
+    "id": "20261214-182600-9769",
+    "date": "2026-12-14",
+    "time": "18:26:00",
+    "thumb": "images/thumbs/2026-12-14/20261214-182600-9769.jpg",
+    "image": "images/2026-12-14/20261214-182600-9769.jpg",
+    "large": "images/large/2026-12-14/20261214-182600-9769.jpg",
+    "doing": "look for haircut inspo",
+    "category": null,
+    "description": "This is a person looking at the camera against a pale background. They are holding a device in their hands.",
+    "emotion": "Sadness",
+    "valence": "-0.28",
+    "arousal": "-0.24"
   }
 ]
