@@ -10044,5 +10044,19 @@
     "emotion": "Neutral",
     "valence": "-0.04",
     "arousal": "-0.12"
+  },
+  {
+    "id": "20261214-141451-4f1a",
+    "date": "2026-12-14",
+    "time": "14:14:51",
+    "thumb": "images/thumbs/2026-12-14/20261214-141451-4f1a.jpg",
+    "image": "images/2026-12-14/20261214-141451-4f1a.jpg",
+    "large": "images/large/2026-12-14/20261214-141451-4f1a.jpg",
+    "doing": "in a meeting",
+    "category": null,
+    "description": "This is a girl looking at the camera in a room with a window and a wall. She is standing with her hands in front of her face.",
+    "emotion": "Neutral",
+    "valence": "-0.31",
+    "arousal": "-0.20"
   }
 ]
