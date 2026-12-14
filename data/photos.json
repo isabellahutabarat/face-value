@@ -9907,5 +9907,19 @@
     "emotion": "Sadness",
     "valence": "-0.55",
     "arousal": "-0.13"
+  },
+  {
+    "id": "20261214-114351-a3aa",
+    "date": "2026-12-14",
+    "time": "11:43:51",
+    "thumb": "images/thumbs/2026-12-14/20261214-114351-a3aa.jpg",
+    "image": "images/2026-12-14/20261214-114351-a3aa.jpg",
+    "large": "images/large/2026-12-14/20261214-114351-a3aa.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a girl lying on a bed, with a large pillow beside her. She is looking down at something in her hands.",
+    "emotion": "Surprise",
+    "valence": "-0.36",
+    "arousal": "0.26"
   }
 ]
