@@ -10059,5 +10059,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.31",
     "arousal": "-0.20"
+  },
+  {
+    "id": "20261214-143101-acfd",
+    "date": "2026-12-14",
+    "time": "14:31:01",
+    "thumb": "images/thumbs/2026-12-14/20261214-143101-acfd.jpg",
+    "image": "images/2026-12-14/20261214-143101-acfd.jpg",
+    "large": "images/large/2026-12-14/20261214-143101-acfd.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person looking at the camera against a pale background. They are standing in a dark space with a portion of an object visible to the right.",
+    "emotion": "Sadness",
+    "valence": "-0.35",
+    "arousal": "-0.04"
   }
 ];
