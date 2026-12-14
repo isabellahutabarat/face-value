@@ -10206,5 +10206,16 @@
     "emotion": "Neutral",
     "valence": "-0.04",
     "arousal": "-0.04"
+  },
+  {
+    "id": "20261214-172129-1628",
+    "date": "2026-12-14",
+    "time": "17:21:29",
+    "thumb": "images/thumbs/2026-12-14/20261214-172129-1628.jpg",
+    "image": "images/2026-12-14/20261214-172129-1628.jpg",
+    "large": "images/large/2026-12-14/20261214-172129-1628.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person standing in front of a wall, with their head and shoulders visible. They are looking up towards the top of the frame."
   }
 ]
