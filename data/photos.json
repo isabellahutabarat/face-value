@@ -10167,5 +10167,19 @@
     "doing": "eating food",
     "category": "eating",
     "description": "This is a person leaning against a wall. They are looking upwards."
+  },
+  {
+    "id": "20261214-163743-d087",
+    "date": "2026-12-14",
+    "time": "16:37:43",
+    "thumb": "images/thumbs/2026-12-14/20261214-163743-d087.jpg",
+    "image": "images/2026-12-14/20261214-163743-d087.jpg",
+    "large": "images/large/2026-12-14/20261214-163743-d087.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person looking at the camera against a plain wall. They are holding their hands up to their face.",
+    "emotion": "Sadness",
+    "valence": "-0.34",
+    "arousal": "-0.24"
   }
 ]
