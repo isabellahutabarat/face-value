@@ -10181,5 +10181,16 @@
     "emotion": "Sadness",
     "valence": "-0.34",
     "arousal": "-0.24"
+  },
+  {
+    "id": "20261214-165106-2915",
+    "date": "2026-12-14",
+    "time": "16:51:06",
+    "thumb": "images/thumbs/2026-12-14/20261214-165106-2915.jpg",
+    "image": "images/2026-12-14/20261214-165106-2915.jpg",
+    "large": "images/large/2026-12-14/20261214-165106-2915.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person holding a glass in front of their face. They are standing in a dark room against a wall."
   }
 ]
