@@ -9851,5 +9851,19 @@
     "emotion": "Neutral",
     "valence": "-0.04",
     "arousal": "-0.27"
+  },
+  {
+    "id": "20261214-103644-6452",
+    "date": "2026-12-14",
+    "time": "10:36:44",
+    "thumb": "images/thumbs/2026-12-14/20261214-103644-6452.jpg",
+    "image": "images/2026-12-14/20261214-103644-6452.jpg",
+    "large": "images/large/2026-12-14/20261214-103644-6452.jpg",
+    "doing": "checking texts",
+    "category": null,
+    "description": "This is a girl sitting in a room, with her hand resting on the edge of a pillow.",
+    "emotion": "Sadness",
+    "valence": "-0.48",
+    "arousal": "-0.04"
   }
 ]
