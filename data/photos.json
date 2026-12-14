@@ -10128,5 +10128,19 @@
     "emotion": "Neutral",
     "valence": "-0.14",
     "arousal": "-0.11"
+  },
+  {
+    "id": "20261214-154542-be9e",
+    "date": "2026-12-14",
+    "time": "15:45:42",
+    "thumb": "images/thumbs/2026-12-14/20261214-154542-be9e.jpg",
+    "image": "images/2026-12-14/20261214-154542-be9e.jpg",
+    "large": "images/large/2026-12-14/20261214-154542-be9e.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl lying on a bed with a pillow. She is looking directly at the camera with a neutral expression.",
+    "emotion": "Sadness",
+    "valence": "-0.47",
+    "arousal": "-0.10"
   }
 ]
