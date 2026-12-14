@@ -10157,5 +10157,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.27",
     "arousal": "-0.05"
+  },
+  {
+    "id": "20261214-162256-f066",
+    "date": "2026-12-14",
+    "time": "16:22:56",
+    "thumb": "images/thumbs/2026-12-14/20261214-162256-f066.jpg",
+    "image": "images/2026-12-14/20261214-162256-f066.jpg",
+    "large": "images/large/2026-12-14/20261214-162256-f066.jpg",
+    "doing": "eating food",
+    "category": "eating",
+    "description": "This is a person leaning against a wall. They are looking upwards."
   }
 ];
