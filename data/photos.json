@@ -10231,5 +10231,19 @@
     "emotion": "Sadness",
     "valence": "-0.35",
     "arousal": "-0.09"
+  },
+  {
+    "id": "20261214-175548-61ad",
+    "date": "2026-12-14",
+    "time": "17:55:48",
+    "thumb": "images/thumbs/2026-12-14/20261214-175548-61ad.jpg",
+    "image": "images/2026-12-14/20261214-175548-61ad.jpg",
+    "large": "images/large/2026-12-14/20261214-175548-61ad.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a girl lying on a bed with pillows. She is looking at the camera with a slight smile.",
+    "emotion": "Sadness",
+    "valence": "0.04",
+    "arousal": "-0.25"
   }
 ]
