@@ -10455,5 +10455,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "0.04",
     "arousal": "0.03"
+  },
+  {
+    "id": "20261215-125808-b15a",
+    "date": "2026-12-15",
+    "time": "12:58:08",
+    "thumb": "images/thumbs/2026-12-15/20261215-125808-b15a.jpg",
+    "image": "images/2026-12-15/20261215-125808-b15a.jpg",
+    "large": "images/large/2026-12-15/20261215-125808-b15a.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person lying on a bed in a room. They are wearing glasses and a sweatshirt, and a window with blinds is visible in the background.",
+    "emotion": "Fear",
+    "valence": "0.04",
+    "arousal": "0.22"
   }
 ];
