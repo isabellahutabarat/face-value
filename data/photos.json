@@ -10440,5 +10440,19 @@
     "doing": "doing work",
     "category": "work",
     "description": "This is a person lying on a bed in a room, with their eyes closed. They are resting with their arms outstretched."
+  },
+  {
+    "id": "20261215-124642-90c2",
+    "date": "2026-12-15",
+    "time": "12:46:42",
+    "thumb": "images/thumbs/2026-12-15/20261215-124642-90c2.jpg",
+    "image": "images/2026-12-15/20261215-124642-90c2.jpg",
+    "large": "images/large/2026-12-15/20261215-124642-90c2.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person lying on a bed in a room with a window. They are wearing glasses and a sweatshirt, and a pillow is behind their head.",
+    "emotion": "Neutral",
+    "valence": "0.04",
+    "arousal": "0.03"
   }
 ]
