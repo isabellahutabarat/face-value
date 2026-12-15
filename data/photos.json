@@ -10348,5 +10348,16 @@
     "doing": "working out",
     "category": null,
     "description": "This is a person doing a floor exercise on a yoga mat in a bedroom. They are wearing a sports bra and shorts and appear to be stretching."
+  },
+  {
+    "id": "20261214-221234-d3e1",
+    "date": "2026-12-14",
+    "time": "22:12:34",
+    "thumb": "images/thumbs/2026-12-14/20261214-221234-d3e1.jpg",
+    "image": "images/2026-12-14/20261214-221234-d3e1.jpg",
+    "large": "images/large/2026-12-14/20261214-221234-d3e1.jpg",
+    "doing": null,
+    "category": null,
+    "description": "This is a person looking through a small, dark opening. They are gazing at a blurred, horizontal surface with a bright line in the center."
   }
 ]
