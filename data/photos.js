@@ -10374,5 +10374,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Disgust",
     "valence": "-0.34",
     "arousal": "0.15"
+  },
+  {
+    "id": "20261215-113020-00e6",
+    "date": "2026-12-15",
+    "time": "11:30:20",
+    "thumb": "images/thumbs/2026-12-15/20261215-113020-00e6.jpg",
+    "image": "images/2026-12-15/20261215-113020-00e6.jpg",
+    "large": "images/large/2026-12-15/20261215-113020-00e6.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying in bed, holding a device in their hands.",
+    "emotion": "Surprise",
+    "valence": "-0.29",
+    "arousal": "0.20"
   }
 ];
