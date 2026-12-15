@@ -10536,5 +10536,19 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "sitting down",
     "category": null,
     "description": "This is a window with curtains and blinds. The curtains are hanging from a rod and partially drawn."
+  },
+  {
+    "id": "20261215-145553-f1c6",
+    "date": "2026-12-15",
+    "time": "14:55:53",
+    "thumb": "images/thumbs/2026-12-15/20261215-145553-f1c6.jpg",
+    "image": "images/2026-12-15/20261215-145553-f1c6.jpg",
+    "large": "images/large/2026-12-15/20261215-145553-f1c6.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person looking at the camera with their hand on their forehead, standing in front of a window with blinds.",
+    "emotion": "Surprise",
+    "valence": "-0.39",
+    "arousal": "-0.06"
   }
 ];
