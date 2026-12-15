@@ -10633,5 +10633,19 @@
     "emotion": "Neutral",
     "valence": "-0.08",
     "arousal": "-0.20"
+  },
+  {
+    "id": "20261215-163611-a958",
+    "date": "2026-12-15",
+    "time": "16:36:11",
+    "thumb": "images/thumbs/2026-12-15/20261215-163611-a958.jpg",
+    "image": "images/2026-12-15/20261215-163611-a958.jpg",
+    "large": "images/large/2026-12-15/20261215-163611-a958.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person with their eyes closed, standing in front of a window. They are positioned in a room with curtains and a window blind.",
+    "emotion": "Sadness",
+    "valence": "-0.28",
+    "arousal": "-0.14"
   }
 ]
