@@ -10564,5 +10564,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.24",
     "arousal": "0.05"
+  },
+  {
+    "id": "20261215-152531-b8db",
+    "date": "2026-12-15",
+    "time": "15:25:31",
+    "thumb": "images/thumbs/2026-12-15/20261215-152531-b8db.jpg",
+    "image": "images/2026-12-15/20261215-152531-b8db.jpg",
+    "large": "images/large/2026-12-15/20261215-152531-b8db.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person looking at the camera from near a window. They are standing in a room with curtains and blinds.",
+    "emotion": "Neutral",
+    "valence": "-0.31",
+    "arousal": "-0.09"
   }
 ];
