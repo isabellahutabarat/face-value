@@ -10327,5 +10327,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.11",
     "arousal": "-0.24"
+  },
+  {
+    "id": "20261214-213908-f7fc",
+    "date": "2026-12-14",
+    "time": "21:39:08",
+    "thumb": "images/thumbs/2026-12-14/20261214-213908-f7fc.jpg",
+    "image": "images/2026-12-14/20261214-213908-f7fc.jpg",
+    "large": "images/large/2026-12-14/20261214-213908-f7fc.jpg",
+    "doing": "working out",
+    "category": null,
+    "description": "This is a girl playing guitar at a desk in her room."
   }
 ];
