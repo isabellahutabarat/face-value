@@ -10550,5 +10550,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Surprise",
     "valence": "-0.39",
     "arousal": "-0.06"
+  },
+  {
+    "id": "20261215-150937-b9fa",
+    "date": "2026-12-15",
+    "time": "15:09:37",
+    "thumb": "images/thumbs/2026-12-15/20261215-150937-b9fa.jpg",
+    "image": "images/2026-12-15/20261215-150937-b9fa.jpg",
+    "large": "images/large/2026-12-15/20261215-150937-b9fa.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person standing in front of a window, looking directly at the camera. They are wearing a shirt and have their hair pulled back.",
+    "emotion": "Neutral",
+    "valence": "-0.24",
+    "arousal": "0.05"
   }
 ];
