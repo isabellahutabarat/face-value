@@ -10687,5 +10687,16 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "showing options to lexi",
     "category": null,
     "description": "This is a person sitting in a room, looking at a device. The person is positioned in front of a light fixture with a chain."
+  },
+  {
+    "id": "20261215-173900-50ed",
+    "date": "2026-12-15",
+    "time": "17:39:00",
+    "thumb": "images/thumbs/2026-12-15/20261215-173900-50ed.jpg",
+    "image": "images/2026-12-15/20261215-173900-50ed.jpg",
+    "large": "images/large/2026-12-15/20261215-173900-50ed.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a girl looking out of a window. She is standing in a room with blinds and curtains, and appears to be gazing upwards."
   }
 ];
