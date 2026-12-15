@@ -10675,5 +10675,16 @@
     "emotion": "Neutral",
     "valence": "-0.12",
     "arousal": "-0.28"
+  },
+  {
+    "id": "20261215-172329-9bd3",
+    "date": "2026-12-15",
+    "time": "17:23:29",
+    "thumb": "images/thumbs/2026-12-15/20261215-172329-9bd3.jpg",
+    "image": "images/2026-12-15/20261215-172329-9bd3.jpg",
+    "large": "images/large/2026-12-15/20261215-172329-9bd3.jpg",
+    "doing": "showing options to lexi",
+    "category": null,
+    "description": "This is a person sitting in a room, looking at a device. The person is positioned in front of a light fixture with a chain."
   }
 ]
