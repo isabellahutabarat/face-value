@@ -10525,5 +10525,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.43",
     "arousal": "-0.21"
+  },
+  {
+    "id": "20261215-143248-3571",
+    "date": "2026-12-15",
+    "time": "14:32:48",
+    "thumb": "images/thumbs/2026-12-15/20261215-143248-3571.jpg",
+    "image": "images/2026-12-15/20261215-143248-3571.jpg",
+    "large": "images/large/2026-12-15/20261215-143248-3571.jpg",
+    "doing": "sitting down",
+    "category": null,
+    "description": "This is a window with curtains and blinds. The curtains are hanging from a rod and partially drawn."
   }
 ];
