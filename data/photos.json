@@ -10661,5 +10661,19 @@
     "emotion": "Neutral",
     "valence": "-0.10",
     "arousal": "-0.08"
+  },
+  {
+    "id": "20261215-170805-cf2e",
+    "date": "2026-12-15",
+    "time": "17:08:05",
+    "thumb": "images/thumbs/2026-12-15/20261215-170805-cf2e.jpg",
+    "image": "images/2026-12-15/20261215-170805-cf2e.jpg",
+    "large": "images/large/2026-12-15/20261215-170805-cf2e.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person sitting at a desk, with their eyes closed, in a room with a window and curtains.",
+    "emotion": "Neutral",
+    "valence": "-0.12",
+    "arousal": "-0.28"
   }
 ]
