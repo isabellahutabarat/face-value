@@ -10723,5 +10723,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.15",
     "arousal": "-0.16"
+  },
+  {
+    "id": "20261215-181755-31bf",
+    "date": "2026-12-15",
+    "time": "18:17:55",
+    "thumb": "images/thumbs/2026-12-15/20261215-181755-31bf.jpg",
+    "image": "images/2026-12-15/20261215-181755-31bf.jpg",
+    "large": "images/large/2026-12-15/20261215-181755-31bf.jpg",
+    "doing": "writing an email",
+    "category": null,
+    "description": "This is a person sitting on a couch in a room with curtains. They are looking towards the camera with their eyes closed.",
+    "emotion": "Surprise",
+    "valence": "-0.10",
+    "arousal": "0.08"
   }
 ];
