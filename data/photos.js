@@ -10299,5 +10299,19 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "on my phone",
     "category": "phone",
     "description": "This is a person taking a photograph with a phone in a bed. They are holding the phone with their hand against the screen."
+  },
+  {
+    "id": "20261214-192149-47f1",
+    "date": "2026-12-14",
+    "time": "19:21:49",
+    "thumb": "images/thumbs/2026-12-14/20261214-192149-47f1.jpg",
+    "image": "images/2026-12-14/20261214-192149-47f1.jpg",
+    "large": "images/large/2026-12-14/20261214-192149-47f1.jpg",
+    "doing": "booking appointment",
+    "category": null,
+    "description": "This is a person lying on a bed, holding a remote control. They are looking down at the remote with their eyes closed.",
+    "emotion": "Sadness",
+    "valence": "-0.15",
+    "arousal": "-0.05"
   }
 ];
