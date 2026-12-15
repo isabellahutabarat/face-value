@@ -10287,5 +10287,16 @@
     "emotion": "Neutral",
     "valence": "-0.34",
     "arousal": "0.05"
+  },
+  {
+    "id": "20261214-185900-203f",
+    "date": "2026-12-14",
+    "time": "18:59:00",
+    "thumb": "images/thumbs/2026-12-14/20261214-185900-203f.jpg",
+    "image": "images/2026-12-14/20261214-185900-203f.jpg",
+    "large": "images/large/2026-12-14/20261214-185900-203f.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person taking a photograph with a phone in a bed. They are holding the phone with their hand against the screen."
   }
 ]
