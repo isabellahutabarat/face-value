@@ -10578,5 +10578,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.31",
     "arousal": "-0.09"
+  },
+  {
+    "id": "20261215-153550-9c48",
+    "date": "2026-12-15",
+    "time": "15:35:50",
+    "thumb": "images/thumbs/2026-12-15/20261215-153550-9c48.jpg",
+    "image": "images/2026-12-15/20261215-153550-9c48.jpg",
+    "large": "images/large/2026-12-15/20261215-153550-9c48.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person with their eyes closed, sitting in front of a window. They are positioned in a room with curtains and a blind.",
+    "emotion": "Sadness",
+    "valence": "-0.28",
+    "arousal": "-0.23"
   }
 ];
