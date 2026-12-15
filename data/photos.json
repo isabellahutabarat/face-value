@@ -10415,5 +10415,19 @@
     "emotion": "Neutral",
     "valence": "-0.38",
     "arousal": "-0.28"
+  },
+  {
+    "id": "20261215-121842-5836",
+    "date": "2026-12-15",
+    "time": "12:18:42",
+    "thumb": "images/thumbs/2026-12-15/20261215-121842-5836.jpg",
+    "image": "images/2026-12-15/20261215-121842-5836.jpg",
+    "large": "images/large/2026-12-15/20261215-121842-5836.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying in bed with a pillow. They are looking down at the camera with their eyes closed.",
+    "emotion": "Surprise",
+    "valence": "-0.32",
+    "arousal": "0.11"
   }
 ]
