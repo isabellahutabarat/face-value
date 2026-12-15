@@ -10709,5 +10709,19 @@ window.FACE_VALUE_PHOTOS = [
     "doing": "doing work",
     "category": "work",
     "description": "This is a person sitting in front of a piano, leaning over to look at the keys. The person is holding a piece of fabric in their hands."
+  },
+  {
+    "id": "20261215-180641-17a3",
+    "date": "2026-12-15",
+    "time": "18:06:41",
+    "thumb": "images/thumbs/2026-12-15/20261215-180641-17a3.jpg",
+    "image": "images/2026-12-15/20261215-180641-17a3.jpg",
+    "large": "images/large/2026-12-15/20261215-180641-17a3.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person sitting on a couch in a room, looking down at something in their hands. They are partially obscured by curtains in the background.",
+    "emotion": "Neutral",
+    "valence": "-0.15",
+    "arousal": "-0.16"
   }
 ];
