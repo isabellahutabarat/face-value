@@ -10496,5 +10496,19 @@
     "emotion": "Neutral",
     "valence": "-0.29",
     "arousal": "-0.08"
+  },
+  {
+    "id": "20261215-140646-741e",
+    "date": "2026-12-15",
+    "time": "14:06:46",
+    "thumb": "images/thumbs/2026-12-15/20261215-140646-741e.jpg",
+    "image": "images/2026-12-15/20261215-140646-741e.jpg",
+    "large": "images/large/2026-12-15/20261215-140646-741e.jpg",
+    "doing": "in a meeting",
+    "category": null,
+    "description": "This is a person sitting by a window with their arm raised, holding their face with their hand. They are looking towards the camera.",
+    "emotion": "Sadness",
+    "valence": "-0.20",
+    "arousal": "-0.20"
   }
 ]
