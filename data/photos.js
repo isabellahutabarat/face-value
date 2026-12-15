@@ -10402,5 +10402,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.55",
     "arousal": "-0.20"
+  },
+  {
+    "id": "20261215-115959-0e7c",
+    "date": "2026-12-15",
+    "time": "11:59:59",
+    "thumb": "images/thumbs/2026-12-15/20261215-115959-0e7c.jpg",
+    "image": "images/2026-12-15/20261215-115959-0e7c.jpg",
+    "large": "images/large/2026-12-15/20261215-115959-0e7c.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person lying on a bed in a room. They are looking down with their eyes closed.",
+    "emotion": "Neutral",
+    "valence": "-0.38",
+    "arousal": "-0.28"
   }
 ];
