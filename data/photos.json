@@ -10468,5 +10468,19 @@
     "emotion": "Fear",
     "valence": "0.04",
     "arousal": "0.22"
+  },
+  {
+    "id": "20261215-132131-f01c",
+    "date": "2026-12-15",
+    "time": "13:21:31",
+    "thumb": "images/thumbs/2026-12-15/20261215-132131-f01c.jpg",
+    "image": "images/2026-12-15/20261215-132131-f01c.jpg",
+    "large": "images/large/2026-12-15/20261215-132131-f01c.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "She is wearing a top and has her hair pulled back.",
+    "emotion": "Sadness",
+    "valence": "-0.28",
+    "arousal": "-0.10"
   }
 ]
