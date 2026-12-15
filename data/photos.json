@@ -10619,5 +10619,19 @@
     "emotion": "Surprise",
     "valence": "-0.21",
     "arousal": "0.02"
+  },
+  {
+    "id": "20261215-161736-f8ce",
+    "date": "2026-12-15",
+    "time": "16:17:36",
+    "thumb": "images/thumbs/2026-12-15/20261215-161736-f8ce.jpg",
+    "image": "images/2026-12-15/20261215-161736-f8ce.jpg",
+    "large": "images/large/2026-12-15/20261215-161736-f8ce.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person looking at the camera from above a window. They are holding a cloth up to their face.",
+    "emotion": "Neutral",
+    "valence": "-0.08",
+    "arousal": "-0.20"
   }
 ]
