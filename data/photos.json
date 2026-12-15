@@ -10357,7 +10357,21 @@
     "image": "images/2026-12-14/20261214-221234-d3e1.jpg",
     "large": "images/large/2026-12-14/20261214-221234-d3e1.jpg",
     "doing": null,
-    "category": null,
+    "category": "unlabeled",
     "description": "This is a person looking through a small, dark opening. They are gazing at a blurred, horizontal surface with a bright line in the center."
+  },
+  {
+    "id": "20261215-111511-12bb",
+    "date": "2026-12-15",
+    "time": "11:15:11",
+    "thumb": "images/thumbs/2026-12-15/20261215-111511-12bb.jpg",
+    "image": "images/2026-12-15/20261215-111511-12bb.jpg",
+    "large": "images/large/2026-12-15/20261215-111511-12bb.jpg",
+    "doing": "doing work",
+    "category": "work",
+    "description": "This is a person sitting in a room, wearing glasses and a hoodie. They are looking downwards with their mouth slightly closed.",
+    "emotion": "Disgust",
+    "valence": "-0.34",
+    "arousal": "0.15"
   }
 ]
