@@ -10312,5 +10312,19 @@
     "emotion": "Sadness",
     "valence": "-0.15",
     "arousal": "-0.05"
+  },
+  {
+    "id": "20261214-194133-6f0e",
+    "date": "2026-12-14",
+    "time": "19:41:33",
+    "thumb": "images/thumbs/2026-12-14/20261214-194133-6f0e.jpg",
+    "image": "images/2026-12-14/20261214-194133-6f0e.jpg",
+    "large": "images/large/2026-12-14/20261214-194133-6f0e.jpg",
+    "doing": "on my phone",
+    "category": "phone",
+    "description": "This is a person lying in bed with their head resting on a pillow. They are looking down at something in the darkness.",
+    "emotion": "Neutral",
+    "valence": "-0.11",
+    "arousal": "-0.24"
   }
 ]
