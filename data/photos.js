@@ -10737,5 +10737,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Surprise",
     "valence": "-0.10",
     "arousal": "0.08"
+  },
+  {
+    "id": "20261217-184824-28c1",
+    "date": "2026-12-17",
+    "time": "18:48:24",
+    "thumb": "images/thumbs/2026-12-17/20261217-184824-28c1.jpg",
+    "image": "images/2026-12-17/20261217-184824-28c1.jpg",
+    "large": "images/large/2026-12-17/20261217-184824-28c1.jpg",
+    "doing": "opened computer",
+    "category": null,
+    "description": "This is a girl lying in bed, looking towards the camera with a closed eye. She is positioned in front of a window with blinds.",
+    "emotion": "Sadness",
+    "valence": "-0.12",
+    "arousal": "-0.06"
   }
 ];
