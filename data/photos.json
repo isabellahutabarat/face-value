@@ -10778,5 +10778,19 @@
     "emotion": "Neutral",
     "valence": "-0.32",
     "arousal": "-0.05"
+  },
+  {
+    "id": "20261217-193942-6db0",
+    "date": "2026-12-17",
+    "time": "19:39:42",
+    "thumb": "images/thumbs/2026-12-17/20261217-193942-6db0.jpg",
+    "image": "images/2026-12-17/20261217-193942-6db0.jpg",
+    "large": "images/large/2026-12-17/20261217-193942-6db0.jpg",
+    "doing": "watching new girl",
+    "category": "shows",
+    "description": "This is a person lying in bed with another person, looking at a device. The person is positioned near a window with blinds and a shelf above.",
+    "emotion": "Contempt",
+    "valence": "0.17",
+    "arousal": "-0.19"
   }
 ]
