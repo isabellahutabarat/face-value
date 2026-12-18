@@ -10792,5 +10792,19 @@
     "emotion": "Contempt",
     "valence": "0.17",
     "arousal": "-0.19"
+  },
+  {
+    "id": "20261217-195511-a1f5",
+    "date": "2026-12-17",
+    "time": "19:55:11",
+    "thumb": "images/thumbs/2026-12-17/20261217-195511-a1f5.jpg",
+    "image": "images/2026-12-17/20261217-195511-a1f5.jpg",
+    "large": "images/large/2026-12-17/20261217-195511-a1f5.jpg",
+    "doing": "watching the truman show",
+    "category": null,
+    "description": "This is a person lying on a bed with their face in their hands. Another person is looking at them from beside the bed.",
+    "emotion": "Neutral",
+    "valence": "-0.25",
+    "arousal": "0.19"
   }
 ]
