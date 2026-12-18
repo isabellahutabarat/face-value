@@ -10806,5 +10806,19 @@
     "emotion": "Neutral",
     "valence": "-0.25",
     "arousal": "0.19"
+  },
+  {
+    "id": "20261217-204831-a7e6",
+    "date": "2026-12-17",
+    "time": "20:48:31",
+    "thumb": "images/thumbs/2026-12-17/20261217-204831-a7e6.jpg",
+    "image": "images/2026-12-17/20261217-204831-a7e6.jpg",
+    "large": "images/large/2026-12-17/20261217-204831-a7e6.jpg",
+    "doing": "watching the truman show",
+    "category": null,
+    "description": "This is a person lying in bed with another person. The person is looking towards the window with a partially closed eye.",
+    "emotion": "Neutral",
+    "valence": "-0.07",
+    "arousal": "0.06"
   }
 ]
