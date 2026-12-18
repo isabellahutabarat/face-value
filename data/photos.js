@@ -10821,5 +10821,16 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.07",
     "arousal": "0.06"
+  },
+  {
+    "id": "20261217-211446-0d6d",
+    "date": "2026-12-17",
+    "time": "21:14:46",
+    "thumb": "images/thumbs/2026-12-17/20261217-211446-0d6d.jpg",
+    "image": "images/2026-12-17/20261217-211446-0d6d.jpg",
+    "large": "images/large/2026-12-17/20261217-211446-0d6d.jpg",
+    "doing": "peace!",
+    "category": null,
+    "description": "This is a person looking out of a window in a room. They are sitting in a bed and appear to be gazing at the window blinds."
   }
 ];
