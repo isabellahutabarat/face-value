@@ -10765,5 +10765,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.00",
     "arousal": "0.04"
+  },
+  {
+    "id": "20261217-192257-d225",
+    "date": "2026-12-17",
+    "time": "19:22:57",
+    "thumb": "images/thumbs/2026-12-17/20261217-192257-d225.jpg",
+    "image": "images/2026-12-17/20261217-192257-d225.jpg",
+    "large": "images/large/2026-12-17/20261217-192257-d225.jpg",
+    "doing": "watching new girl",
+    "category": "shows",
+    "description": "This is a person sitting in a room with another person, looking at the camera. The person has a window behind them with blinds visible.",
+    "emotion": "Neutral",
+    "valence": "-0.32",
+    "arousal": "-0.05"
   }
 ];
