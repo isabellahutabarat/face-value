@@ -10751,5 +10751,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.12",
     "arousal": "-0.06"
+  },
+  {
+    "id": "20261217-190343-e5ce",
+    "date": "2026-12-17",
+    "time": "19:03:43",
+    "thumb": "images/thumbs/2026-12-17/20261217-190343-e5ce.jpg",
+    "image": "images/2026-12-17/20261217-190343-e5ce.jpg",
+    "large": "images/large/2026-12-17/20261217-190343-e5ce.jpg",
+    "doing": "on primd",
+    "category": null,
+    "description": "This is a person lying on a bed with another person, and they are looking at the camera. The person is holding a pillow with their hand and appears to be partially obscured by the darkness.",
+    "emotion": "Neutral",
+    "valence": "-0.00",
+    "arousal": "0.04"
   }
 ];
