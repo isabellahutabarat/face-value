@@ -10846,5 +10846,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Neutral",
     "valence": "-0.04",
     "arousal": "-0.19"
+  },
+  {
+    "id": "20261220-230959-d5d7",
+    "date": "2026-12-20",
+    "time": "23:09:59",
+    "thumb": "images/thumbs/2026-12-20/20261220-230959-d5d7.jpg",
+    "image": "images/2026-12-20/20261220-230959-d5d7.jpg",
+    "large": "images/large/2026-12-20/20261220-230959-d5d7.jpg",
+    "doing": "watched new girl",
+    "category": null,
+    "description": "This is a person holding a phone up to a window, taking a picture. They are looking down at the phone while a second person is visible in the background.",
+    "emotion": "Surprise",
+    "valence": "0.06",
+    "arousal": "0.13"
   }
 ];
