@@ -10831,5 +10831,19 @@
     "doing": "peace!",
     "category": null,
     "description": "This is a person looking out of a window in a room. They are sitting in a bed and appear to be gazing at the window blinds."
+  },
+  {
+    "id": "20261220-223954-9314",
+    "date": "2026-12-20",
+    "time": "22:39:54",
+    "thumb": "images/thumbs/2026-12-20/20261220-223954-9314.jpg",
+    "image": "images/2026-12-20/20261220-223954-9314.jpg",
+    "large": "images/large/2026-12-20/20261220-223954-9314.jpg",
+    "doing": "opened my computer",
+    "category": "rest",
+    "description": "This is a girl looking at the camera in a room. She is sitting on a dark surface with a window behind her.",
+    "emotion": "Neutral",
+    "valence": "-0.04",
+    "arousal": "-0.19"
   }
 ]
