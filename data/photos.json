@@ -10887,5 +10887,16 @@
     "emotion": "Neutral",
     "valence": "0.14",
     "arousal": "-0.13"
+  },
+  {
+    "id": "20261222-012526-0af2",
+    "date": "2026-12-22",
+    "time": "01:25:26",
+    "thumb": "images/thumbs/2026-12-22/20261222-012526-0af2.jpg",
+    "image": "images/2026-12-22/20261222-012526-0af2.jpg",
+    "large": "images/large/2026-12-22/20261222-012526-0af2.jpg",
+    "doing": "watching b99",
+    "category": null,
+    "description": "This is a girl looking at the camera in a room. She is wearing a t-shirt and her hair is partially covering her face."
   }
 ]
