@@ -10874,5 +10874,19 @@ window.FACE_VALUE_PHOTOS = [
     "emotion": "Sadness",
     "valence": "-0.33",
     "arousal": "-0.00"
+  },
+  {
+    "id": "20261222-010417-0dea",
+    "date": "2026-12-22",
+    "time": "01:04:17",
+    "thumb": "images/thumbs/2026-12-22/20261222-010417-0dea.jpg",
+    "image": "images/2026-12-22/20261222-010417-0dea.jpg",
+    "large": "images/large/2026-12-22/20261222-010417-0dea.jpg",
+    "doing": "watching b99",
+    "category": null,
+    "description": "This is a girl leaning against a cushion in a room. She is looking towards the camera with a neutral expression.",
+    "emotion": "Neutral",
+    "valence": "0.14",
+    "arousal": "-0.13"
   }
 ];
