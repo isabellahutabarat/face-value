@@ -10859,5 +10859,19 @@
     "emotion": "Surprise",
     "valence": "0.06",
     "arousal": "0.13"
+  },
+  {
+    "id": "20261222-004421-5c81",
+    "date": "2026-12-22",
+    "time": "00:44:21",
+    "thumb": "images/thumbs/2026-12-22/20261222-004421-5c81.jpg",
+    "image": "images/2026-12-22/20261222-004421-5c81.jpg",
+    "large": "images/large/2026-12-22/20261222-004421-5c81.jpg",
+    "doing": "watching b99",
+    "category": null,
+    "description": "This is a girl sitting at a table and eating a piece of food with a napkin. She is looking directly at the camera while holding the food in her hand.",
+    "emotion": "Sadness",
+    "valence": "-0.33",
+    "arousal": "-0.00"
   }
 ]
